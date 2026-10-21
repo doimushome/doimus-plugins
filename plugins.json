@@ -1,0 +1,450 @@
+[
+  {
+    "id": "doimus-ai-assistant",
+    "repository": "https://github.com/doimushome/doimus-ai-assistant",
+    "license": "MIT",
+    "display_name": "AI Assistant",
+    "description": "Voice-controlled AI assistant for your smart home. Talk naturally to control devices — supports Claude, OpenAI, and any OpenAI-compatible provider.",
+    "category": "Hub",
+    "icon": "🤖",
+    "tags": [
+      "ai",
+      "voice",
+      "assistant",
+      "nlp"
+    ],
+    "permissions": [
+      "voice"
+    ]
+  },
+  {
+    "id": "doimus-airmega",
+    "repository": "https://github.com/doimushome/doimus-airmega",
+    "license": "Apache-2.0",
+    "display_name": "Airmega",
+    "description": "Coway Airmega purifiers through the vendor's cloud — the units expose no local API.",
+    "category": "Air Quality",
+    "icon": "🌬️",
+    "tags": [
+      "air-purifier",
+      "coway",
+      "airmega"
+    ]
+  },
+  {
+    "id": "doimus-alexa",
+    "repository": "https://github.com/doimushome/doimus-alexa",
+    "license": "Apache-2.0",
+    "display_name": "Alexa",
+    "description": "Your Doimus devices, speaking Alexa. No cloud skills required — just the bridge.",
+    "category": "Hub",
+    "icon": "🗣️",
+    "tags": [
+      "alexa",
+      "voice",
+      "amazon"
+    ]
+  },
+  {
+    "id": "doimus-aprica",
+    "repository": "https://github.com/doimushome/doimus-aprica",
+    "license": "MIT",
+    "display_name": "Aprica",
+    "description": "Waste collection calendar with countdowns. Never miss bin day again.",
+    "category": "Utility",
+    "icon": "🗑️",
+    "tags": [
+      "waste",
+      "recycling",
+      "aprica",
+      "calendar"
+    ]
+  },
+  {
+    "id": "doimus-ariston-heater",
+    "repository": "https://github.com/doimushome/doimus-ariston-heater",
+    "license": "MIT",
+    "display_name": "Ariston Heater",
+    "description": "Ariston Velis/Lydos water heaters through the Ariston NET cloud — the units expose no local API.",
+    "category": "Climate",
+    "icon": "🚿",
+    "tags": [
+      "heater",
+      "ariston",
+      "water-heater"
+    ]
+  },
+  {
+    "id": "doimus-ble-presence",
+    "repository": "https://github.com/doimushome/doimus-ble-presence",
+    "license": "MIT",
+    "display_name": "BLE Presence",
+    "description": "Turns phone Bluetooth signals into presence detection. Know who's home without asking.",
+    "category": "Sensor",
+    "icon": "📡",
+    "tags": [
+      "ble",
+      "bluetooth",
+      "presence",
+      "occupancy"
+    ]
+  },
+  {
+    "id": "doimus-bold",
+    "repository": "https://github.com/doimushome/doimus-bold",
+    "license": "MIT",
+    "display_name": "Bold",
+    "description": "Bold smart locks — your door takes orders from your hub, not a stranger's server.",
+    "category": "Security",
+    "icon": "🔐",
+    "tags": [
+      "lock",
+      "bold"
+    ]
+  },
+  {
+    "id": "doimus-broadlink-rm",
+    "repository": "https://github.com/doimushome/doimus-broadlink-rm",
+    "license": "Apache-2.0",
+    "display_name": "Broadlink RM",
+    "description": "Broadlink IR/RF blaster — resurrect your old remote-controlled gear into the smart grid.",
+    "category": "Hub",
+    "icon": "📡",
+    "tags": [
+      "ir",
+      "rf",
+      "broadlink",
+      "remote"
+    ]
+  },
+  {
+    "id": "doimus-cloudedge",
+    "repository": "https://github.com/doimushome/doimus-cloudedge",
+    "license": "MIT",
+    "display_name": "CloudEdge",
+    "description": "CloudEdge/Meari cameras — ieGeek, DEKCO, ZUMIMALL and friends, through the vendor's cloud.",
+    "category": "Security",
+    "icon": "📹",
+    "tags": [
+      "camera",
+      "cloudedge",
+      "iegeek",
+      "meari"
+    ],
+    "permissions": [
+      "camera"
+    ]
+  },
+  {
+    "id": "doimus-daikin",
+    "repository": "https://github.com/doimushome/doimus-daikin",
+    "license": "MIT",
+    "display_name": "Daikin",
+    "description": "Daikin heat pumps and AC, controlled locally. Climate you own, not rent.",
+    "category": "Climate",
+    "icon": "❄️",
+    "tags": [
+      "daikin",
+      "ac",
+      "heat-pump",
+      "climate"
+    ]
+  },
+  {
+    "id": "doimus-esphome",
+    "repository": "https://github.com/doimushome/doimus-esphome",
+    "license": "MIT",
+    "display_name": "ESPHome",
+    "description": "ESPHome devices, REST-native. Your DIY sensors and switches, fully at home.",
+    "category": "Hub",
+    "icon": "🔌",
+    "tags": [
+      "esphome",
+      "esp32",
+      "esp8266"
+    ]
+  },
+  {
+    "id": "doimus-google-nest",
+    "repository": "https://github.com/doimushome/doimus-google-nest",
+    "license": "MIT",
+    "display_name": "Google Nest",
+    "description": "Google Nest devices via the SDM API — smart home comfort without handing over the keys.",
+    "category": "Climate",
+    "icon": "🏠",
+    "tags": [
+      "google",
+      "nest",
+      "thermostat",
+      "camera"
+    ]
+  },
+  {
+    "id": "doimus-govee",
+    "repository": "https://github.com/doimushome/doimus-govee",
+    "license": "MIT",
+    "display_name": "Govee",
+    "description": "Govee LED strips, bulbs and plugs — color your world, keep your data.",
+    "category": "Lighting",
+    "icon": "💡",
+    "tags": [
+      "govee",
+      "led",
+      "light"
+    ]
+  },
+  {
+    "id": "doimus-hue",
+    "repository": "https://github.com/doimushome/doimus-hue",
+    "license": "Apache-2.0",
+    "display_name": "Philips Hue",
+    "description": "Philips Hue bridge and Hue-compatible lights & sensors — the classics, done locally.",
+    "category": "Lighting",
+    "icon": "💡",
+    "tags": [
+      "hue",
+      "philips",
+      "light",
+      "sensor"
+    ]
+  },
+  {
+    "id": "doimus-meross",
+    "repository": "https://github.com/doimushome/doimus-meross",
+    "license": "MIT",
+    "display_name": "Meross",
+    "description": "Meross smart devices over local HTTP — no cloud detour required.",
+    "category": "Switches",
+    "icon": "🔌",
+    "tags": [
+      "meross",
+      "plug",
+      "switch"
+    ]
+  },
+  {
+    "id": "doimus-mqtt",
+    "repository": "https://github.com/doimushome/doimus-mqtt",
+    "license": "Apache-2.0",
+    "display_name": "MQTT",
+    "description": "Generic MQTT bridge — speak the language every smart thing understands.",
+    "category": "Hub",
+    "icon": "📨",
+    "tags": [
+      "mqtt",
+      "bridge",
+      "protocol"
+    ]
+  },
+  {
+    "id": "doimus-octopus",
+    "repository": "https://github.com/doimushome/doimus-octopus",
+    "license": "MIT",
+    "display_name": "Octopus Energy",
+    "description": "Octopus Energy (EU) consumption via the Kraken API. Watch your usage, not your wallet vanish.",
+    "category": "Energy",
+    "icon": "🐙",
+    "tags": [
+      "octopus",
+      "energy",
+      "electricity",
+      "kraken",
+      "consumption"
+    ]
+  },
+  {
+    "id": "doimus-onecta",
+    "repository": "https://github.com/doimushome/doimus-onecta",
+    "license": "Apache-2.0",
+    "display_name": "Daikin Onecta",
+    "description": "Daikin air conditioners through the Onecta cloud — for units whose Wi-Fi adapter exposes no local API.",
+    "category": "Climate",
+    "icon": "❄️",
+    "tags": [
+      "daikin",
+      "aircon",
+      "hvac",
+      "onecta",
+      "cloud"
+    ]
+  },
+  {
+    "id": "doimus-ring",
+    "repository": "https://github.com/doimushome/doimus-ring",
+    "license": "MIT",
+    "display_name": "Ring",
+    "description": "Ring doorbells, cameras, alarm and sensors through Ring's cloud — see who's there.",
+    "category": "Security",
+    "icon": "🔔",
+    "tags": [
+      "ring",
+      "doorbell",
+      "camera",
+      "alarm"
+    ]
+  },
+  {
+    "id": "doimus-roborock",
+    "repository": "https://github.com/doimushome/doimus-roborock",
+    "license": "Apache-2.0",
+    "display_name": "Roborock",
+    "description": "Roborock vacuums over the LAN while the vacuum is awake, and over the cloud when it sleeps.",
+    "category": "Appliances",
+    "icon": "🤖",
+    "tags": [
+      "roborock",
+      "vacuum",
+      "robot"
+    ]
+  },
+  {
+    "id": "doimus-shelly",
+    "repository": "https://github.com/doimushome/doimus-shelly",
+    "license": "MIT",
+    "display_name": "Shelly",
+    "description": "Shelly relays and sensors — tiny, cheap, and totally local. A smart home staple.",
+    "category": "Switches",
+    "icon": "⚡",
+    "tags": [
+      "shelly",
+      "relay",
+      "sensor"
+    ]
+  },
+  {
+    "id": "doimus-sonos",
+    "repository": "https://github.com/doimushome/doimus-sonos",
+    "license": "MIT",
+    "display_name": "Sonos",
+    "description": "Sonos speakers via local UPnP — fill every room, no cloud in the playlist.",
+    "category": "Hub",
+    "icon": "🔊",
+    "tags": [
+      "sonos",
+      "speaker",
+      "audio"
+    ]
+  },
+  {
+    "id": "doimus-switchbot",
+    "repository": "https://github.com/doimushome/doimus-switchbot",
+    "license": "MIT",
+    "display_name": "SwitchBot",
+    "description": "SwitchBot — robot fingers for old-school switches. Everything gets smarter, nothing gets replaced.",
+    "category": "Switches",
+    "icon": "🔵",
+    "tags": [
+      "switchbot",
+      "bot",
+      "curtain"
+    ]
+  },
+  {
+    "id": "doimus-tapo-kasa",
+    "repository": "https://github.com/doimushome/doimus-tapo-kasa",
+    "license": "Apache-2.0",
+    "display_name": "Tapo/Kasa",
+    "description": "TP-Link Tapo/Kasa hubs with sensors and cameras — TP-Link gear, Doimus brains.",
+    "category": "Switches",
+    "icon": "🔌",
+    "tags": [
+      "tp-link",
+      "tapo",
+      "kasa",
+      "camera",
+      "sensor"
+    ],
+    "permissions": [
+      "camera"
+    ]
+  },
+  {
+    "id": "doimus-tradfri",
+    "repository": "https://github.com/doimushome/doimus-tradfri",
+    "license": "MIT",
+    "display_name": "IKEA TRADFRI",
+    "description": "IKEA TRADFRI lighting via the gateway — flat-pack smart home, minimal assembly required.",
+    "category": "Lighting",
+    "icon": "🪴",
+    "tags": [
+      "ikea",
+      "tradfri",
+      "light"
+    ]
+  },
+  {
+    "id": "doimus-tuya",
+    "repository": "https://github.com/doimushome/doimus-tuya",
+    "license": "MIT",
+    "display_name": "Tuya",
+    "description": "Tuya/Smart Life devices — the giant ecosystem, minus the cloudy feelings.",
+    "category": "Switches",
+    "icon": "🔌",
+    "tags": [
+      "tuya",
+      "smart-life",
+      "switch",
+      "bulb"
+    ],
+    "permissions": [
+      "camera"
+    ]
+  },
+  {
+    "id": "doimus-wemo",
+    "repository": "https://github.com/doimushome/doimus-wemo",
+    "license": "MIT",
+    "display_name": "WeMo",
+    "description": "Belkin WeMo smart devices — plug it in, switch it on, keep it local.",
+    "category": "Switches",
+    "icon": "🔌",
+    "tags": [
+      "wemo",
+      "belkin",
+      "plug",
+      "switch"
+    ]
+  },
+  {
+    "id": "doimus-xiaomi",
+    "repository": "https://github.com/doimushome/doimus-xiaomi",
+    "license": "Apache-2.0",
+    "display_name": "Xiaomi",
+    "description": "Xiaomi Mi Home & Aqara via Mi Cloud — bring the whole Xiaomi family under one roof.",
+    "category": "Hub",
+    "icon": "🏠",
+    "tags": [
+      "xiaomi",
+      "mi-home",
+      "aqara"
+    ]
+  },
+  {
+    "id": "doimus-zigbee",
+    "repository": "https://github.com/doimushome/doimus-zigbee",
+    "license": "Apache-2.0",
+    "display_name": "Zigbee",
+    "description": "Zigbee devices via zigbee-herdsman — the whole protocol, one USB stick away.",
+    "category": "Hub",
+    "icon": "📡",
+    "tags": [
+      "zigbee",
+      "zigbee2mqtt",
+      "hub"
+    ]
+  },
+  {
+    "id": "doimus-zwave",
+    "repository": "https://github.com/doimushome/doimus-zwave",
+    "license": "MIT",
+    "display_name": "Z-Wave",
+    "description": "Z-Wave devices via Z-Wave JS — a rock-solid radio for the rest of your gear.",
+    "category": "Hub",
+    "icon": "📶",
+    "tags": [
+      "zwave",
+      "controller",
+      "protocol"
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+name: Check fleet licences
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # The policy file is the source of truth, so check it is internally sound
+  # before spending a checkout on every repo.
+  policy:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.list.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Validate the licence policy
+        run: node scripts/check-licenses.mjs --self
+      - name: Validate plugins.json
+        run: node scripts/validate-registry.js
+      - id: list
+        name: Build the repo matrix
+        run: |
+          matrix=$(node -e "const p=require('./policy/licenses.json');console.log(JSON.stringify(Object.keys(p.repos)))")
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+
+  # One job per repo: a failure names the repo that drifted.
+  #
+  # The fleet repos are private, so checking out a sibling needs a token with
+  # `repo` scope — GITHUB_TOKEN cannot reach them. Add the PAT as the
+  # FLEET_TOKEN secret; without it this job fails, which is the point.
+  licences:
+    needs: policy
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        repo: ${{ fromJSON(needs.policy.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: doimus-plugins
+      - uses: actions/checkout@v5
+        with:
+          repository: doimushome/${{ matrix.repo }}
+          path: ${{ matrix.repo }}
+          token: ${{ secrets.FLEET_TOKEN }}
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Check licences
+        run: node doimus-plugins/scripts/check-licenses.mjs --workspace . --repo ${{ matrix.repo }}

@@ -1,0 +1,21 @@
+node_modules/
+*.log
+.env
+
+# Shared sensitive-file baseline — secrets, keys and runtime state that must never be committed
+
+
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.mobileprovision
+*.keystore
+*.jks
+credentials*
+
+*session*.json
+*cache*.json
+*.db
