@@ -12,9 +12,6 @@
       "voice",
       "assistant",
       "nlp"
-    ],
-    "permissions": [
-      "voice"
     ]
   },
   {
@@ -130,9 +127,6 @@
       "cloudedge",
       "iegeek",
       "meari"
-    ],
-    "permissions": [
-      "camera"
     ]
   },
   {
@@ -353,9 +347,6 @@
       "kasa",
       "camera",
       "sensor"
-    ],
-    "permissions": [
-      "camera"
     ]
   },
   {
@@ -385,9 +376,6 @@
       "smart-life",
       "switch",
       "bulb"
-    ],
-    "permissions": [
-      "camera"
     ]
   },
   {

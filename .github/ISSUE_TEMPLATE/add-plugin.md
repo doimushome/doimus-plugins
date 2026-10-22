@@ -27,4 +27,4 @@ labels: plugin
 - [ ] Tested with a Doimus hub
 
 See the [plugin skills](https://github.com/doimushome/doimus-skill) and the README's
-performance checklist before opening the PR.
+[performance checklist](../../README.md#performance--consistency-checklist) before opening the PR.

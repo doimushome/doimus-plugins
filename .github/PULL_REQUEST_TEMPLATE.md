@@ -41,11 +41,7 @@
 
 ### Performance & consistency
 
-- [ ] Heavy SDKs are required inside `start()` (after config validation), not at module top
-- [ ] Uses `node:https` instead of the global `fetch`
-- [ ] `Intl` formatters are cached, not rebuilt per call
-- [ ] Pollers guard against overlapping runs and `unref()` their timers
-- [ ] `"host": "shared"` used only if the plugin holds no long-lived socket/BLE/serial/camera resource
+- [ ] All items in the README's [Performance & consistency checklist](../README.md#performance--consistency-checklist) hold
 
 See the [Doimus plugin skills](https://github.com/doimushome/doimus-skill) for the
 scaffold, transport recipes, the CI workflow and the registry rules.
