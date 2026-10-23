@@ -11,24 +11,20 @@ const file = path.join(__dirname, "..", "plugins.json");
 const REQUIRED = ["id", "repository", "display_name", "category"];
 const NAME_RE = /^[a-z0-9][a-z0-9-]*$/;
 
-// The allowed categories are documented once, in the README, which is the
-// registry's source of truth. The site's catalog filter builds its own list
-// from the entries, so there is no second copy to keep in sync.
-function readCategories() {
-  const readme = fs.readFileSync(path.join(__dirname, "..", "README.md"), "utf8");
-  const row = readme.match(/^\|\s*`category`\s*\|[^|]*\|([^|]*)\|/m);
-  if (!row) return null;
-  const categories = [...row[1].matchAll(/`([^`]+)`/g)].map((m) => m[1]);
-  return categories.length > 0 ? categories : null;
-}
-
-const CATEGORIES = readCategories();
-if (!CATEGORIES) {
-  console.error(
-    "could not read the allowed categories from README.md — its `category` field row must list them",
-  );
-  process.exit(1);
-}
+// The allowed categories are documented in the README; the list is hardcoded
+// here so the validator does not depend on parsing README markdown at runtime.
+const CATEGORIES = [
+  "Air Quality",
+  "Appliances",
+  "Climate",
+  "Energy",
+  "Hub",
+  "Lighting",
+  "Security",
+  "Sensor",
+  "Switches",
+  "Utility",
+];
 
 let plugins;
 try {

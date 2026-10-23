@@ -8,21 +8,14 @@ labels: plugin
 ## Plugin: <!-- name -->
 
 - **Source repository:** <!-- https://github.com/you/doimus-your-plugin (must be public) -->
-- **Category:** <!-- Air Quality / Appliances / Climate / Energy / Hub / Lighting / Security / Sensor / Switches / Utility -->
+- **Category:** <!-- one of the categories listed in the README -->
 - **Devices supported:** <!-- brief list -->
 
 ### Checklist
 
-- [ ] Source repository is public
-- [ ] `package.json` has a `doimus` block (`"doimus": { "type": "native" }`)
-- [ ] `config.schema.json` exists
-- [ ] Only real schema keys used — no Home Assistant-vestige keys (`pluginAlias`,
-      `pluginType`, `singular`, `headerDisplay`, `footerDisplay`, `form`, `helpText`,
-      `enumNames`) or inert `format` values (`email`, `ipv4`, `textarea`, `text`)
-- [ ] Every device `type` is a platform type (`light`, `switch`, `sensor`, `lock`,
-      `thermostat`, `camera`, `doorbell`, `fan`, `blind`, `outlet`, `meter`,
-      `ai_assistant`, `speaker`, `bridge`)
-- [ ] CI workflow present (manifest/schema/syntax, tests, secret scan)
+The full submission rules, entry format, licensing and setup-quality requirements
+live in the [README](../../README.md); the plugin skills cover the rest. Confirm:
+
 - [ ] Entry added to `plugins.json` (sorted by `id`) and `node scripts/validate-registry.js` passes
 - [ ] Tested with a Doimus hub
 

@@ -16,7 +16,6 @@
     "",
     "tier:               core | plugin | service | docs",
     "notice:             true when the repo must ship a NOTICE file",
-    "upstreamLicenseCopy: true when the upstream's own licence text must ship with it",
     "changes:            the statement of changes, quoted in the NOTICE file",
     "gplReimplemented:   true when no upstream code is included and the upstream",
     "                    licence is therefore not shipped"
@@ -26,7 +25,6 @@
       "tier": "core",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": false,
       "upstreams": [
         {
           "name": "NOAA Solar Calculator",
@@ -42,7 +40,6 @@
       "tier": "core",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "jetpack-compose-performance (Google LLC, android-agent-skills)",
@@ -59,35 +56,30 @@
       "tier": "core",
       "license": "Apache-2.0",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-plugins": {
       "tier": "core",
       "license": "Apache-2.0",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-skill": {
       "tier": "core",
       "license": "Apache-2.0",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-brand-book": {
       "tier": "docs",
       "license": "Apache-2.0",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-push-relay": {
       "tier": "service",
       "license": "MIT",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
 
@@ -95,7 +87,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-hue",
@@ -111,7 +102,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-airmega",
@@ -127,7 +117,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-alexa",
@@ -144,7 +133,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-broadlink-rm",
@@ -160,7 +148,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-mqttthing",
@@ -176,7 +163,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "hass-xiaomi-miot",
@@ -192,7 +178,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-zigbee-nt",
@@ -224,7 +209,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-kasa-hub",
@@ -264,7 +248,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-daikin-cloud",
@@ -281,7 +264,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-bold",
@@ -297,7 +279,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-daikin-local",
@@ -313,7 +294,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-govee",
@@ -329,7 +309,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-meross",
@@ -345,7 +324,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-wemo",
@@ -361,7 +339,6 @@
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-roborock-vacuum",
@@ -385,7 +362,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-tuya-platform",
@@ -439,7 +415,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-sonos",
@@ -456,7 +431,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-switchbot",
@@ -472,7 +446,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "homebridge-google-nest-sdm",
@@ -488,7 +461,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "ring-client-api",
@@ -504,7 +476,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": true,
       "upstreams": [
         {
           "name": "zwave-js",
@@ -521,7 +492,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": false,
       "upstreams": [
         {
           "name": "homebridge-ikea-tradfri-gateway",
@@ -538,7 +508,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": false,
       "upstreams": [
         {
           "name": "homebridge-shelly-ng",
@@ -555,7 +524,6 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
-      "upstreamLicenseCopy": false,
       "upstreams": [
         {
           "name": "homebridge-esphome-hv2",
@@ -573,42 +541,36 @@
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-ai-assistant": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-aprica": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-ariston-heater": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-cloudedge": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     },
     "doimus-octopus": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
-      "upstreamLicenseCopy": false,
       "upstreams": []
     }
   }
