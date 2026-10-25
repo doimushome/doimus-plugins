@@ -91,7 +91,7 @@
     "repository": "https://github.com/doimushome/doimus-bold",
     "license": "MIT",
     "display_name": "Bold",
-    "description": "Bold smart locks — your door takes orders from your hub, not a stranger's server.",
+    "description": "Bold smart locks — paired with your Bold account, then controlled from your hub.",
     "category": "Security",
     "icon": "🔐",
     "tags": [
@@ -178,7 +178,7 @@
     "repository": "https://github.com/doimushome/doimus-govee",
     "license": "MIT",
     "display_name": "Govee",
-    "description": "Govee LED strips, bulbs and plugs — color your world, keep your data.",
+    "description": "Govee LED strips, bulbs and plugs — color your world from your hub.",
     "category": "Lighting",
     "icon": "💡",
     "tags": [
@@ -368,7 +368,7 @@
     "repository": "https://github.com/doimushome/doimus-tuya",
     "license": "MIT",
     "display_name": "Tuya",
-    "description": "Tuya/Smart Life devices — the giant ecosystem, minus the cloudy feelings.",
+    "description": "Tuya/Smart Life devices — the giant ecosystem, local where the device allows it.",
     "category": "Switches",
     "icon": "🔌",
     "tags": [
