@@ -33,7 +33,7 @@
     "repository": "https://github.com/doimushome/doimus-alexa",
     "license": "Apache-2.0",
     "display_name": "Alexa",
-    "description": "Your Doimus devices, speaking Alexa. No cloud skills required — just the bridge.",
+    "description": "Your Doimus devices, speaking Alexa — through a local bridge.",
     "category": "Hub",
     "icon": "🗣️",
     "tags": [
@@ -134,7 +134,7 @@
     "repository": "https://github.com/doimushome/doimus-daikin",
     "license": "MIT",
     "display_name": "Daikin",
-    "description": "Daikin heat pumps and AC, controlled locally. Climate you own, not rent.",
+    "description": "Daikin heat pumps and AC, controlled over your LAN. Climate you own, not rent.",
     "category": "Climate",
     "icon": "❄️",
     "tags": [
@@ -192,7 +192,7 @@
     "repository": "https://github.com/doimushome/doimus-hue",
     "license": "Apache-2.0",
     "display_name": "Philips Hue",
-    "description": "Philips Hue bridge and Hue-compatible lights & sensors — the classics, done locally.",
+    "description": "Philips Hue bridge and Hue-compatible lights & sensors — the classics, on your LAN.",
     "category": "Lighting",
     "icon": "💡",
     "tags": [
@@ -207,7 +207,7 @@
     "repository": "https://github.com/doimushome/doimus-meross",
     "license": "MIT",
     "display_name": "Meross",
-    "description": "Meross smart devices over local HTTP — no cloud detour required.",
+    "description": "Meross smart devices over local HTTP — straight to the device.",
     "category": "Switches",
     "icon": "🔌",
     "tags": [
@@ -296,7 +296,7 @@
     "repository": "https://github.com/doimushome/doimus-shelly",
     "license": "MIT",
     "display_name": "Shelly",
-    "description": "Shelly relays and sensors — tiny, cheap, and totally local. A smart home staple.",
+    "description": "Shelly relays and sensors — tiny, cheap, and on your LAN. A smart home staple.",
     "category": "Switches",
     "icon": "⚡",
     "tags": [
@@ -310,7 +310,7 @@
     "repository": "https://github.com/doimushome/doimus-sonos",
     "license": "MIT",
     "display_name": "Sonos",
-    "description": "Sonos speakers via local UPnP — fill every room, no cloud in the playlist.",
+    "description": "Sonos speakers via local UPnP — fill every room.",
     "category": "Hub",
     "icon": "🔊",
     "tags": [
@@ -383,7 +383,7 @@
     "repository": "https://github.com/doimushome/doimus-wemo",
     "license": "MIT",
     "display_name": "WeMo",
-    "description": "Belkin WeMo smart devices — plug it in, switch it on, keep it local.",
+    "description": "Belkin WeMo smart devices — plug it in, switch it on, direct on your LAN.",
     "category": "Switches",
     "icon": "🔌",
     "tags": [
