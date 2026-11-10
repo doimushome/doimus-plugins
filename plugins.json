@@ -4,7 +4,7 @@
     "repository": "https://github.com/doimushome/doimus-ai-assistant",
     "license": "MIT",
     "display_name": "AI Assistant",
-    "description": "Voice-controlled AI assistant for your smart home. Talk naturally to control devices — supports Claude, OpenAI, and any OpenAI-compatible provider.",
+    "description": "DEPRECATED — replaced by built-in offline Needle 3 engine (since v1.2.0). Remove this plugin; voice control now runs locally on the hub.",
     "category": "Hub",
     "icon": "🤖",
     "tags": [
@@ -12,7 +12,8 @@
       "voice",
       "assistant",
       "nlp"
-    ]
+    ],
+    "deprecated": true
   },
   {
     "id": "doimus-airmega",
