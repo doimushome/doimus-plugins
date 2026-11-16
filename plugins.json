@@ -1,21 +1,5 @@
 [
   {
-    "id": "doimus-ai-assistant",
-    "repository": "https://github.com/doimushome/doimus-ai-assistant",
-    "license": "MIT",
-    "display_name": "AI Assistant",
-    "description": "DEPRECATED — replaced by built-in offline Needle 3 engine (since v1.2.0). Remove this plugin; voice control now runs locally on the hub.",
-    "category": "Hub",
-    "icon": "🤖",
-    "tags": [
-      "ai",
-      "voice",
-      "assistant",
-      "nlp"
-    ],
-    "deprecated": true
-  },
-  {
     "id": "doimus-airmega",
     "repository": "https://github.com/doimushome/doimus-airmega",
     "license": "Apache-2.0",
@@ -245,6 +229,22 @@
       "electricity",
       "kraken",
       "consumption"
+    ]
+  },
+  {
+    "id": "doimus-ocpp",
+    "repository": "https://github.com/doimushome/doimus-ocpp",
+    "license": "MIT",
+    "display_name": "OCPP",
+    "description": "OCPP 1.6J central system for EV chargers — connect chargers (including Daze) to your hub over WebSocket.",
+    "category": "Energy",
+    "icon": "🔌",
+    "tags": [
+      "ocpp",
+      "ev",
+      "charger",
+      "evse",
+      "wallbox"
     ]
   },
   {
