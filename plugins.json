@@ -1,5 +1,20 @@
 [
   {
+    "category": "Lighting",
+    "description": "Circadian brightness and colour temperature for every light on the hub. Runs entirely locally: computes the sun's position from your coordinates and commands other plugins' lights — the reference orchestration plugin.",
+    "display_name": "Adaptive Lighting",
+    "icon": "🌗",
+    "id": "doimus-adaptive-lighting",
+    "license": "MIT",
+    "repository": "https://github.com/doimushome/doimus-adaptive-lighting",
+    "tags": [
+      "lighting",
+      "circadian",
+      "adaptive-lighting",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-airmega",
     "repository": "https://github.com/doimushome/doimus-airmega",
     "license": "Apache-2.0",
@@ -216,22 +231,6 @@
     ]
   },
   {
-    "id": "doimus-octopus",
-    "repository": "https://github.com/doimushome/doimus-octopus",
-    "license": "MIT",
-    "display_name": "Octopus Energy",
-    "description": "Octopus Energy (EU) consumption via the Kraken API. Watch your usage, not your wallet vanish.",
-    "category": "Energy",
-    "icon": "🐙",
-    "tags": [
-      "octopus",
-      "energy",
-      "electricity",
-      "kraken",
-      "consumption"
-    ]
-  },
-  {
     "id": "doimus-ocpp",
     "repository": "https://github.com/doimushome/doimus-ocpp",
     "license": "MIT",
@@ -245,6 +244,22 @@
       "charger",
       "evse",
       "wallbox"
+    ]
+  },
+  {
+    "id": "doimus-octopus",
+    "repository": "https://github.com/doimushome/doimus-octopus",
+    "license": "MIT",
+    "display_name": "Octopus Energy",
+    "description": "Octopus Energy (EU) consumption via the Kraken API. Watch your usage, not your wallet vanish.",
+    "category": "Energy",
+    "icon": "🐙",
+    "tags": [
+      "octopus",
+      "energy",
+      "electricity",
+      "kraken",
+      "consumption"
     ]
   },
   {
