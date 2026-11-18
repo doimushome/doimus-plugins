@@ -145,7 +145,7 @@
         }
       ]
     },
-    "doimus-embed": {
+    "doimus-core": {
       "tier": "core",
       "license": "Apache-2.0",
       "notice": true,
