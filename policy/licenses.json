@@ -21,82 +21,11 @@
     "                    licence is therefore not shipped"
   ],
   "repos": {
-    "doimus-embed": {
-      "tier": "core",
-      "license": "Apache-2.0",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "NOAA Solar Calculator",
-          "url": "https://www.esrl.noaa.gov/gmd/grad/solcalc/",
-          "license": "Public domain (US Government work)",
-          "licenseFile": null,
-          "files": ["backend/internal/weather/sun.go"],
-          "changes": "Solar position algorithms reimplemented in Go. The NOAA work is in the public domain, so no licence copy ships with this repository."
-        }
-      ]
-    },
-    "doimus-mobile": {
-      "tier": "core",
-      "license": "Apache-2.0",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "jetpack-compose-performance (Google LLC, android-agent-skills)",
-          "url": "https://github.com/mflib/android-agent-skills",
-          "license": "Apache-2.0",
-          "licenseFile": "LICENSE.txt",
-          "licenseFileTarget": ".agents/skills/jetpack-compose-performance/LICENSE.txt",
-          "files": [".agents/skills/jetpack-compose-performance/"],
-          "changes": "Vendored documentation skill, unmodified, from the jetpack-compose/jetpack-compose-performance directory. No shipped Kotlin derives from it. The skill's own frontmatter points at a LICENSE.txt that was missing from the vendored copy; it is restored here. The skill's reference material cites the Now in Android project (https://github.com/android/nowinandroid, Apache-2.0)."
-        }
-      ]
-    },
-    "doimus-website": {
-      "tier": "core",
-      "license": "Apache-2.0",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-plugins": {
-      "tier": "core",
-      "license": "Apache-2.0",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-skill": {
-      "tier": "core",
-      "license": "Apache-2.0",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-brand-book": {
-      "tier": "docs",
-      "license": "Apache-2.0",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-push-relay": {
-      "tier": "service",
+    "doimus-adaptive-lighting": {
+      "tier": "plugin",
       "license": "MIT",
       "notice": false,
       "upstreams": []
-    },
-
-    "doimus-hue": {
-      "tier": "plugin",
-      "license": "Apache-2.0",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-hue",
-          "url": "https://github.com/ebaauw/homebridge-hue",
-          "license": "Apache-2.0",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. Bridge discovery, the local HTTP client, link-button API key creation and the device-to-capability mapping were rewritten against the bridge's own local API."
-        }
-      ]
     },
     "doimus-airmega": {
       "tier": "plugin",
@@ -108,7 +37,10 @@
           "url": "https://github.com/apexskier/homebridge-airmega",
           "license": "Apache-2.0",
           "licenseFile": "LICENSE",
-          "files": ["iocare.js", "index.js"],
+          "files": [
+            "iocare.js",
+            "index.js"
+          ],
           "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The IOCare client was rewritten against the vendor's documented REST endpoints, using node-html-parser in place of cheerio, and the function-id, mode and air-volume mappings were re-derived from observed device responses."
         }
       ]
@@ -124,10 +56,53 @@
           "license": "Apache-2.0",
           "licenseFile": null,
           "licenseFrom": "package.json",
-          "files": ["index.js"],
+          "files": [
+            "index.js"
+          ],
           "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The emulated Hue bridge was rewritten against the Hue local API and the Doimus device registry. The upstream declares Apache-2.0 in package.json but ships no LICENSE file, so there is no NOTICE to reproduce."
         }
       ]
+    },
+    "doimus-aprica": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-ariston-heater": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-ble-presence": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-bold": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-bold",
+          "url": "https://github.com/StefanNienhuis/homebridge-bold",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The Bold remote-activation OAuth flow and device list were adapted to the Doimus plugin lifecycle."
+        }
+      ]
+    },
+    "doimus-brand-book": {
+      "tier": "docs",
+      "license": "Apache-2.0",
+      "notice": false,
+      "upstreams": []
     },
     "doimus-broadlink-rm": {
       "tier": "plugin",
@@ -139,8 +114,155 @@
           "url": "https://github.com/lprhodes/homebridge-broadlink-rm",
           "license": "Apache-2.0",
           "licenseFile": "LICENSE",
-          "files": ["broadlink.js", "index.js"],
+          "files": [
+            "broadlink.js",
+            "index.js"
+          ],
           "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The Broadlink encrypted-protocol client was rewritten against the vendor's documented packet format, and the IR code table was replaced by a learned-code flow that stores codes in the plugin's own data directory."
+        }
+      ]
+    },
+    "doimus-cloudedge": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-daikin": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-daikin-local",
+          "url": "https://github.com/cbrandlehner/homebridge-daikin-local",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The local HTTP control and sensor calls were adapted to the Doimus plugin lifecycle and the comma-separated response format was re-parsed against the unit's own responses."
+        }
+      ]
+    },
+    "doimus-embed": {
+      "tier": "core",
+      "license": "Apache-2.0",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "NOAA Solar Calculator",
+          "url": "https://www.esrl.noaa.gov/gmd/grad/solcalc/",
+          "license": "Public domain (US Government work)",
+          "licenseFile": null,
+          "files": [
+            "backend/internal/weather/sun.go"
+          ],
+          "changes": "Solar position algorithms reimplemented in Go. The NOAA work is in the public domain, so no licence copy ships with this repository."
+        }
+      ]
+    },
+    "doimus-esphome": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-esphome-hv2",
+          "url": "https://github.com/BrauCadena/homebridge-esphome-hv2",
+          "license": "GPL-3.0",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "gplReimplemented": true,
+          "changes": "No code from this project is included, so its licence is not shipped. Verified by measurement: none of this plugin's source lines appear verbatim in the upstream (0 of 254 significant lines). The upstream is a Homebridge platform with a different architecture; this plugin is an independent implementation against the ESPHome native API documentation."
+        }
+      ]
+    },
+    "doimus-google-nest": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-google-nest-sdm",
+          "url": "https://github.com/potmat/homebridge-google-nest-sdm",
+          "license": "ISC",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The Smart Device Management command paths and the device classification were adapted to the Doimus capability model."
+        }
+      ]
+    },
+    "doimus-govee": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-govee",
+          "url": "https://github.com/homebridge-plugins/homebridge-govee",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device profile and state parsing were adapted to the Doimus capability model."
+        }
+      ]
+    },
+    "doimus-hue": {
+      "tier": "plugin",
+      "license": "Apache-2.0",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-hue",
+          "url": "https://github.com/ebaauw/homebridge-hue",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. Bridge discovery, the local HTTP client, link-button API key creation and the device-to-capability mapping were rewritten against the bridge's own local API."
+        }
+      ]
+    },
+    "doimus-meross": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-meross",
+          "url": "https://github.com/homebridge-plugins/homebridge-meross",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The Meross TCP protocol, model table and digest signing were rewritten against the vendor's protocol, independently of the upstream's npm package dependency."
+        }
+      ]
+    },
+    "doimus-mobile": {
+      "tier": "core",
+      "license": "Apache-2.0",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "jetpack-compose-performance (Google LLC, android-agent-skills)",
+          "url": "https://github.com/mflib/android-agent-skills",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.txt",
+          "licenseFileTarget": ".agents/skills/jetpack-compose-performance/LICENSE.txt",
+          "files": [
+            ".agents/skills/jetpack-compose-performance/"
+          ],
+          "changes": "Vendored documentation skill, unmodified, from the jetpack-compose/jetpack-compose-performance directory. No shipped Kotlin derives from it. The skill's own frontmatter points at a LICENSE.txt that was missing from the vendored copy; it is restored here. The skill's reference material cites the Now in Android project (https://github.com/android/nowinandroid, Apache-2.0)."
         }
       ]
     },
@@ -154,54 +276,156 @@
           "url": "https://github.com/arachnetech/homebridge-mqttthing",
           "license": "Apache-2.0",
           "licenseFile": "LICENSE",
-          "files": ["index.js"],
+          "files": [
+            "index.js"
+          ],
           "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The MQTT topic template and value-extraction rules were rewritten against the Doimus state model."
         }
       ]
     },
-    "doimus-xiaomi": {
+    "doimus-ocpp": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-octopus": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-onecta": {
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
       "upstreams": [
         {
-          "name": "hass-xiaomi-miot",
-          "url": "https://github.com/al-one/hass-xiaomi-miot",
+          "name": "homebridge-daikin-cloud",
+          "url": "https://github.com/mp-consulting/homebridge-daikin-cloud",
           "license": "Apache-2.0",
           "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The Home Assistant custom-component layer was replaced by the Doimus native plugin API. The Mi Cloud sign-in, request signing and model-to-capability mapping were rewritten against the miot-spec documentation."
+          "files": [
+            "auth.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The PKCE/Gigya sign-in flow was adapted to the Doimus plugin lifecycle, and the OAuth client identifier, secret and redirect URI are read from the hub environment rather than embedded in this repository."
         }
       ]
     },
-    "doimus-zigbee": {
+    "doimus-plugins": {
+      "tier": "core",
+      "license": "Apache-2.0",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-push-relay": {
+      "tier": "service",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-ring": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "ring-client-api",
+          "url": "https://github.com/dgreif/ring",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device type constants are inlined from ring-client-api, which is also used as an npm dependency; the event stream handling was adapted to the Doimus plugin lifecycle."
+        }
+      ]
+    },
+    "doimus-roborock": {
       "tier": "plugin",
       "license": "Apache-2.0",
       "notice": true,
       "upstreams": [
         {
-          "name": "homebridge-zigbee-nt",
-          "url": "https://github.com/madchicken/homebridge-zigbee-nt",
+          "name": "homebridge-roborock-vacuum",
+          "url": "https://github.com/tasict/homebridge-roborock-vacuum",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "roborockAPI.js",
+            "roborockState.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The state code table and the command set were re-derived from the device's own status payload."
+        },
+        {
+          "name": "python-roborock",
+          "url": "https://github.com/Python-roborock/python-roborock",
           "license": "Apache-2.0",
           "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device-type mapping was rewritten against the zigbee-herdsman-converters definitions."
-        },
+          "files": [
+            "roborockCrypto.js",
+            "roborockLocal.js"
+          ],
+          "changes": "The local transport follows python-roborock: the password salt, the timestamp shuffle and the TCP 58867 frame layout are taken from it and re-expressed in JavaScript."
+        }
+      ]
+    },
+    "doimus-shelly": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
         {
-          "name": "zigbee-herdsman",
-          "url": "https://github.com/Koenkk/zigbee-herdsman",
-          "license": "MIT",
+          "name": "homebridge-shelly-ng",
+          "url": "https://github.com/alexryd/homebridge-shelly-ng",
+          "license": "GPL-3.0",
           "licenseFile": "LICENSE",
-          "files": [],
-          "changes": "Used as an npm dependency. Not derived from; listed for attribution."
-        },
+          "files": [
+            "index.js"
+          ],
+          "gplReimplemented": true,
+          "changes": "No code from this project is included, so its licence is not shipped. Verified by measurement: none of this plugin's source lines appear verbatim in the upstream (6 of 359 lines matched only trivial constructs such as 'catch (e)'). The upstream has no device model table at all — it uses the shellies-ng library — while this plugin classifies devices from Shelly's published type codes, which are product facts."
+        }
+      ]
+    },
+    "doimus-skill": {
+      "tier": "core",
+      "license": "Apache-2.0",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-sonos": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
         {
-          "name": "zigbee-herdsman-converters",
-          "url": "https://github.com/Koenkk/zigbee-herdsman-converters",
-          "license": "MIT",
+          "name": "homebridge-sonos",
+          "url": "https://github.com/nfarina/homebridge-sonos",
+          "license": "ISC",
+          "licenseFile": null,
+          "licenseFrom": "package.json",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. SSDP discovery and the speaker resolution were adapted to the Doimus plugin lifecycle. The upstream declares ISC in package.json and ships no LICENSE file."
+        }
+      ]
+    },
+    "doimus-switchbot": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-switchbot",
+          "url": "https://github.com/OpenWonderLabs/homebridge-switchbot",
+          "license": "ISC",
           "licenseFile": "LICENSE",
-          "files": [],
-          "changes": "Used as an npm dependency. Not derived from; listed for attribution."
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device type table, HMAC request signing and the status parsing were adapted to the Doimus capability model."
         }
       ]
     },
@@ -215,7 +439,9 @@
           "url": "https://github.com/zmx264/homebridge-kasa-hub",
           "license": "Apache-2.0",
           "licenseFile": "LICENSE",
-          "files": ["TapoConnect.js"],
+          "files": [
+            "TapoConnect.js"
+          ],
           "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The connect module was adapted to the Doimus plugin lifecycle and the modern tapo-connect key handshake."
         },
         {
@@ -223,7 +449,9 @@
           "url": "https://github.com/kopiro/homebridge-tapo-camera",
           "license": "ISC",
           "licenseFile": "LICENSE",
-          "files": ["TapoCamera.js"],
+          "files": [
+            "TapoCamera.js"
+          ],
           "changes": "The HomeKit camera accessory layer was replaced by the Doimus native plugin API. The login, stok refresh, encryption and snapshot methods were adapted to the Doimus plugin lifecycle."
         },
         {
@@ -244,117 +472,21 @@
         }
       ]
     },
-    "doimus-onecta": {
-      "tier": "plugin",
-      "license": "Apache-2.0",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-daikin-cloud",
-          "url": "https://github.com/mp-consulting/homebridge-daikin-cloud",
-          "license": "Apache-2.0",
-          "licenseFile": "LICENSE",
-          "files": ["auth.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The PKCE/Gigya sign-in flow was adapted to the Doimus plugin lifecycle, and the OAuth client identifier, secret and redirect URI are read from the hub environment rather than embedded in this repository."
-        }
-      ]
-    },
-
-    "doimus-bold": {
+    "doimus-tradfri": {
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
       "upstreams": [
         {
-          "name": "homebridge-bold",
-          "url": "https://github.com/StefanNienhuis/homebridge-bold",
-          "license": "MIT",
+          "name": "homebridge-ikea-tradfri-gateway",
+          "url": "https://github.com/meg768/homebridge-ikea-tradfri-gateway",
+          "license": "GPL-3.0",
           "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The Bold remote-activation OAuth flow and device list were adapted to the Doimus plugin lifecycle."
-        }
-      ]
-    },
-    "doimus-daikin": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-daikin-local",
-          "url": "https://github.com/cbrandlehner/homebridge-daikin-local",
-          "license": "MIT",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The local HTTP control and sensor calls were adapted to the Doimus plugin lifecycle and the comma-separated response format was re-parsed against the unit's own responses."
-        }
-      ]
-    },
-    "doimus-govee": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-govee",
-          "url": "https://github.com/homebridge-plugins/homebridge-govee",
-          "license": "MIT",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device profile and state parsing were adapted to the Doimus capability model."
-        }
-      ]
-    },
-    "doimus-meross": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-meross",
-          "url": "https://github.com/homebridge-plugins/homebridge-meross",
-          "license": "MIT",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The Meross TCP protocol, model table and digest signing were rewritten against the vendor's protocol, independently of the upstream's npm package dependency."
-        }
-      ]
-    },
-    "doimus-wemo": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-wemo",
-          "url": "https://github.com/homebridge-plugins/homebridge-wemo",
-          "license": "MIT",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The SSDP discovery and SOAP request path were rewritten against the Belkin local API."
-        }
-      ]
-    },
-    "doimus-roborock": {
-      "tier": "plugin",
-      "license": "Apache-2.0",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-roborock-vacuum",
-          "url": "https://github.com/tasict/homebridge-roborock-vacuum",
-          "license": "MIT",
-          "licenseFile": "LICENSE",
-          "files": ["roborockAPI.js", "roborockState.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The state code table and the command set were re-derived from the device's own status payload."
-        },
-        {
-          "name": "python-roborock",
-          "url": "https://github.com/Python-roborock/python-roborock",
-          "license": "Apache-2.0",
-          "licenseFile": "LICENSE",
-          "files": ["roborockCrypto.js", "roborockLocal.js"],
-          "changes": "The local transport follows python-roborock: the password salt, the timestamp shuffle and the TCP 58867 frame layout are taken from it and re-expressed in JavaScript."
+          "files": [
+            "index.js"
+          ],
+          "gplReimplemented": true,
+          "changes": "No code from this project is included, so its licence is not shipped. Verified by measurement: none of this plugin's source lines appear verbatim in the upstream (0 of 128 significant lines). The upstream is a Homebridge platform with a different architecture; this plugin is an independent implementation against the gateway's documented API. The IKEA device model identifiers are product facts, not copyrightable expression."
         }
       ]
     },
@@ -398,7 +530,10 @@
           "url": "https://github.com/AlexxIT/go2rtc",
           "license": "MIT",
           "licenseFile": "LICENSE",
-          "files": ["src/camera/WebRTCSignaling.js", "src/camera/openapi-wake.js"],
+          "files": [
+            "src/camera/WebRTCSignaling.js",
+            "src/camera/openapi-wake.js"
+          ],
           "changes": "The WebRTC signalling client is a port of go2rtc's pkg/tuya/mqtt.go, re-expressed in JavaScript for the Doimus camera plugin. The wake path follows go2rtc's approach."
         },
         {
@@ -411,64 +546,76 @@
         }
       ]
     },
-    "doimus-sonos": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-sonos",
-          "url": "https://github.com/nfarina/homebridge-sonos",
-          "license": "ISC",
-          "licenseFile": null,
-          "licenseFrom": "package.json",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. SSDP discovery and the speaker resolution were adapted to the Doimus plugin lifecycle. The upstream declares ISC in package.json and ships no LICENSE file."
-        }
-      ]
+    "doimus-website": {
+      "tier": "core",
+      "license": "Apache-2.0",
+      "notice": false,
+      "upstreams": []
     },
-    "doimus-switchbot": {
+    "doimus-wemo": {
       "tier": "plugin",
       "license": "MIT",
       "notice": true,
       "upstreams": [
         {
-          "name": "homebridge-switchbot",
-          "url": "https://github.com/OpenWonderLabs/homebridge-switchbot",
-          "license": "ISC",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device type table, HMAC request signing and the status parsing were adapted to the Doimus capability model."
-        }
-      ]
-    },
-    "doimus-google-nest": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-google-nest-sdm",
-          "url": "https://github.com/potmat/homebridge-google-nest-sdm",
-          "license": "ISC",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The Smart Device Management command paths and the device classification were adapted to the Doimus capability model."
-        }
-      ]
-    },
-    "doimus-ring": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "ring-client-api",
-          "url": "https://github.com/dgreif/ring",
+          "name": "homebridge-wemo",
+          "url": "https://github.com/homebridge-plugins/homebridge-wemo",
           "license": "MIT",
           "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device type constants are inlined from ring-client-api, which is also used as an npm dependency; the event stream handling was adapted to the Doimus plugin lifecycle."
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The SSDP discovery and SOAP request path were rewritten against the Belkin local API."
+        }
+      ]
+    },
+    "doimus-xiaomi": {
+      "tier": "plugin",
+      "license": "Apache-2.0",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "hass-xiaomi-miot",
+          "url": "https://github.com/al-one/hass-xiaomi-miot",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The Home Assistant custom-component layer was replaced by the Doimus native plugin API. The Mi Cloud sign-in, request signing and model-to-capability mapping were rewritten against the miot-spec documentation."
+        }
+      ]
+    },
+    "doimus-zigbee": {
+      "tier": "plugin",
+      "license": "Apache-2.0",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-zigbee-nt",
+          "url": "https://github.com/madchicken/homebridge-zigbee-nt",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device-type mapping was rewritten against the zigbee-herdsman-converters definitions."
+        },
+        {
+          "name": "zigbee-herdsman",
+          "url": "https://github.com/Koenkk/zigbee-herdsman",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Used as an npm dependency. Not derived from; listed for attribution."
+        },
+        {
+          "name": "zigbee-herdsman-converters",
+          "url": "https://github.com/Koenkk/zigbee-herdsman-converters",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Used as an npm dependency. Not derived from; listed for attribution."
         }
       ]
     },
@@ -482,96 +629,12 @@
           "url": "https://github.com/zwave-js/zwave-js",
           "license": "MIT",
           "licenseFile": "LICENSE",
-          "files": ["index.js"],
+          "files": [
+            "index.js"
+          ],
           "changes": "Used as an npm dependency. The command-class to device-type mapping was aligned against its definitions; no code copied."
         }
       ]
-    },
-
-    "doimus-tradfri": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-ikea-tradfri-gateway",
-          "url": "https://github.com/meg768/homebridge-ikea-tradfri-gateway",
-          "license": "GPL-3.0",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "gplReimplemented": true,
-          "changes": "No code from this project is included, so its licence is not shipped. Verified by measurement: none of this plugin's source lines appear verbatim in the upstream (0 of 128 significant lines). The upstream is a Homebridge platform with a different architecture; this plugin is an independent implementation against the gateway's documented API. The IKEA device model identifiers are product facts, not copyrightable expression."
-        }
-      ]
-    },
-    "doimus-shelly": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-shelly-ng",
-          "url": "https://github.com/alexryd/homebridge-shelly-ng",
-          "license": "GPL-3.0",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "gplReimplemented": true,
-          "changes": "No code from this project is included, so its licence is not shipped. Verified by measurement: none of this plugin's source lines appear verbatim in the upstream (6 of 359 lines matched only trivial constructs such as 'catch (e)'). The upstream has no device model table at all — it uses the shellies-ng library — while this plugin classifies devices from Shelly's published type codes, which are product facts."
-        }
-      ]
-    },
-    "doimus-esphome": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-esphome-hv2",
-          "url": "https://github.com/BrauCadena/homebridge-esphome-hv2",
-          "license": "GPL-3.0",
-          "licenseFile": "LICENSE",
-          "files": ["index.js"],
-          "gplReimplemented": true,
-          "changes": "No code from this project is included, so its licence is not shipped. Verified by measurement: none of this plugin's source lines appear verbatim in the upstream (0 of 254 significant lines). The upstream is a Homebridge platform with a different architecture; this plugin is an independent implementation against the ESPHome native API documentation."
-        }
-      ]
-    },
-
-    "doimus-ble-presence": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-ai-assistant": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-aprica": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-ariston-heater": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-cloudedge": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-octopus": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
     }
   }
 }

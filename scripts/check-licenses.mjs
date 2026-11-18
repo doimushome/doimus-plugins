@@ -114,8 +114,10 @@ if (!SELF) for (const [repo, entry] of Object.entries(policy.repos)) {
   const dir = path.join(ROOT, repo);
   if (!fs.existsSync(dir)) { fail(repo, 'repo directory is missing'); continue; }
 
-  // LICENSE
-  const licensePath = path.join(dir, 'LICENSE');
+  // LICENSE — the fleet carries the extensionless historical name in some
+  // repos and LICENSE.md in the rest; whichever exists is the licence file.
+  let licensePath = path.join(dir, 'LICENSE.md');
+  if (!fs.existsSync(licensePath)) licensePath = path.join(dir, 'LICENSE');
   if (!fs.existsSync(licensePath)) {
     fail(repo, 'LICENSE is missing');
   } else {
