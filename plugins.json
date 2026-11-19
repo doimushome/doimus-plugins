@@ -145,6 +145,22 @@
     ]
   },
   {
+    "id": "doimus-daze",
+    "repository": "https://github.com/doimushome/doimus-daze",
+    "license": "MIT",
+    "display_name": "Daze",
+    "description": "Daze EV chargers (Dazebox) via the Daze cloud — monitor and control charging when no local API is available.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "daze",
+      "dazebox",
+      "ev",
+      "charger",
+      "wallbox"
+    ]
+  },
+  {
     "id": "doimus-esphome",
     "repository": "https://github.com/doimushome/doimus-esphome",
     "license": "MIT",

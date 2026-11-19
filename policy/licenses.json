@@ -162,6 +162,12 @@
         }
       ]
     },
+    "doimus-daze": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
     "doimus-esphome": {
       "tier": "plugin",
       "license": "MIT",
