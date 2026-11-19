@@ -308,7 +308,7 @@
           "files": [
             "auth.js"
           ],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The PKCE/Gigya sign-in flow was adapted to the Doimus plugin lifecycle, and the OAuth client identifier, secret and redirect URI are read from the hub environment rather than embedded in this repository."
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The PKCE/Gigya sign-in flow was adapted to the Doimus plugin lifecycle. The mobile-app OAuth client credentials and related defaults are taken from homebridge-daikin-cloud (public mobile-app client, src/api/daikin-types.ts) as defaults, with optional hub environment variable overrides."
         }
       ]
     },
