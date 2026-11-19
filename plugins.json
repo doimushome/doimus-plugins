@@ -308,6 +308,20 @@
     ]
   },
   {
+    "id": "doimus-samsung-lan",
+    "repository": "https://github.com/doimushome/doimus-samsung-lan",
+    "license": "MIT",
+    "display_name": "Samsung",
+    "description": "Samsung SmartThings appliances over your LAN — washers, dryers, ovens and fridges with no cloud account.",
+    "category": "Appliances",
+    "icon": "🧺",
+    "tags": [
+      "samsung",
+      "smartthings",
+      "appliance"
+    ]
+  },
+  {
     "id": "doimus-shelly",
     "repository": "https://github.com/doimushome/doimus-shelly",
     "license": "MIT",

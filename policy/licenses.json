@@ -370,6 +370,34 @@
         }
       ]
     },
+    "doimus-samsung-lan": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "SmartThings-Local",
+          "url": "https://github.com/QuiteYellow/SmartThings-Local",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "ocf-transport.js",
+            "discover.js"
+          ],
+          "changes": "The Python DTLS-CoAP transport was re-expressed in JavaScript as a pure-Node CoAP codec plus an openssl s_client subprocess bridge; the AC14K_M client identity and the ephemeral DTLS port learning from /oic/res follow the upstream's documented flow."
+        },
+        {
+          "name": "localthings",
+          "url": "https://github.com/mbillow/localthings",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The Home Assistant entity layer was replaced by the Doimus native plugin API. The capability mapping and resource paths follow the upstream's device registry; course tables were re-derived from observed device responses."
+        }
+      ]
+    },
     "doimus-shelly": {
       "tier": "plugin",
       "license": "MIT",
