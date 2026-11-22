@@ -74,10 +74,10 @@ violations with a 422, so schema mistakes are user-facing. Key rules:
 
 - No field is `required` if the plugin can discover or generate it
 - Tuning knobs (poll intervals, timeouts, debug flags) are `"advanced": true`
-- Every credential is `"format": "password"`
+- Every credential is `"format": "password"` (or `"type": "secret"`)
 - Each `description` is one short sentence saying *why* the value is needed
 - A plugin that talks to a device or cloud account declares `"test_action": "testConfig"`
-- No Home Assistant-vestige keys; only `"format": "password"` has any effect
+- No Home Assistant-vestige keys; only `"format": "password"` and `"type": "secret"` hide and redact a value
 - Device `type` must be a platform type (`light`, `switch`, `sensor`, `lock`, …)
 
 ### Performance & consistency checklist
