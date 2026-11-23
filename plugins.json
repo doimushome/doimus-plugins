@@ -29,6 +29,21 @@
     ]
   },
   {
+    "id": "doimus-alarmo",
+    "repository": "https://github.com/doimushome/doimus-alarmo",
+    "license": "Apache-2.0",
+    "display_name": "Alarm Panel",
+    "description": "Inspired by Alarmo, Doimus v1 implements a local virtual alarm panel over your existing contact and motion sensors: away/home/night arming, exit and entry delays, an optional siren and a PIN for disarming after a trigger. No hardware, account or cloud.",
+    "category": "Security",
+    "icon": "🚨",
+    "tags": [
+      "security",
+      "alarm",
+      "sensors",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-alexa",
     "repository": "https://github.com/doimushome/doimus-alexa",
     "license": "Apache-2.0",
@@ -69,6 +84,21 @@
       "heater",
       "ariston",
       "water-heater"
+    ]
+  },
+  {
+    "id": "doimus-better-thermostat",
+    "repository": "https://github.com/doimushome/doimus-better-thermostat",
+    "license": "MIT",
+    "display_name": "Better Thermostat",
+    "description": "Inspired by Better Thermostat, Doimus v1 implements room-aware TRV correction: pairs thermostats with room sensors and window contacts, corrects setpoints, pauses heating on open windows and respects manual changes. Clean-room; no upstream code.",
+    "category": "Climate",
+    "icon": "🌡️",
+    "tags": [
+      "climate",
+      "thermostat",
+      "rooms",
+      "orchestrator"
     ]
   },
   {
@@ -295,6 +325,21 @@
     ]
   },
   {
+    "id": "doimus-presence-simulation",
+    "repository": "https://github.com/doimushome/doimus-presence-simulation",
+    "license": "MIT",
+    "display_name": "Presence Simulation",
+    "description": "Inspired by Presence Simulation, Doimus v1 replays recorded light and switch activity while you are away, with randomised timing, a private history file and automatic pause when someone is home. No hardware, account or cloud.",
+    "category": "Hub",
+    "icon": "🕵️",
+    "tags": [
+      "presence",
+      "automation",
+      "lights",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-ring",
     "repository": "https://github.com/doimushome/doimus-ring",
     "license": "MIT",
@@ -422,6 +467,21 @@
       "smart-life",
       "switch",
       "bulb"
+    ]
+  },
+  {
+    "id": "doimus-washdata",
+    "repository": "https://github.com/doimushome/doimus-washdata",
+    "license": "MIT",
+    "display_name": "Wash Data",
+    "description": "Inspired by WashData, Doimus v1 implements plug-based appliance cycles: detects start and finish from a smart plug's power reading, tracks elapsed time, energy and cost, and learns the last cycle duration. Read-only, clean-room and local.",
+    "category": "Energy",
+    "icon": "🧺",
+    "tags": [
+      "energy",
+      "appliance",
+      "power",
+      "sensor"
     ]
   },
   {

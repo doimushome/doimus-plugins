@@ -45,6 +45,20 @@
         }
       ]
     },
+    "doimus-alarmo": {
+      "tier": "plugin",
+      "license": "Apache-2.0",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Alarmo",
+          "url": "https://github.com/nielsfaber/alarmo",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "changes": "independent state machine and Doimus plugin contract"
+        }
+      ]
+    },
     "doimus-alexa": {
       "tier": "plugin",
       "license": "Apache-2.0",
@@ -74,6 +88,20 @@
       "license": "MIT",
       "notice": false,
       "upstreams": []
+    },
+    "doimus-better-thermostat": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Better Thermostat",
+          "url": "https://github.com/KartoffelToby/better_thermostat",
+          "license": "AGPL-3.0",
+          "gplReimplemented": true,
+          "changes": "Clean-room reimplementation; no upstream code included"
+        }
+      ]
     },
     "doimus-ble-presence": {
       "tier": "plugin",
@@ -128,23 +156,6 @@
       "notice": false,
       "upstreams": []
     },
-    "doimus-daikin": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "homebridge-daikin-local",
-          "url": "https://github.com/cbrandlehner/homebridge-daikin-local",
-          "license": "MIT",
-          "licenseFile": "LICENSE",
-          "files": [
-            "index.js"
-          ],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The local HTTP control and sensor calls were adapted to the Doimus plugin lifecycle and the comma-separated response format was re-parsed against the unit's own responses."
-        }
-      ]
-    },
     "doimus-core": {
       "tier": "core",
       "license": "Apache-2.0",
@@ -159,6 +170,23 @@
             "backend/internal/weather/sun.go"
           ],
           "changes": "Solar position algorithms reimplemented in Go. The NOAA work is in the public domain, so no licence copy ships with this repository."
+        }
+      ]
+    },
+    "doimus-daikin": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-daikin-local",
+          "url": "https://github.com/cbrandlehner/homebridge-daikin-local",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "index.js"
+          ],
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The local HTTP control and sensor calls were adapted to the Doimus plugin lifecycle and the comma-separated response format was re-parsed against the unit's own responses."
         }
       ]
     },
@@ -323,6 +351,20 @@
       "license": "Apache-2.0",
       "notice": false,
       "upstreams": []
+    },
+    "doimus-presence-simulation": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Presence Simulation",
+          "url": "https://github.com/slashback100/presence_simulation",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "clean-room reimplementation for the Doimus plugin runtime"
+        }
+      ]
     },
     "doimus-push-relay": {
       "tier": "service",
@@ -577,6 +619,20 @@
           "licenseFile": "LICENSE",
           "files": [],
           "changes": "Protocol reference only. No code copied."
+        }
+      ]
+    },
+    "doimus-washdata": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "HACS WashData",
+          "url": "https://github.com/3dg1luk43/ha_washdata",
+          "license": "AGPL-3.0",
+          "gplReimplemented": true,
+          "changes": "clean-room implementation written from scratch for Doimus"
         }
       ]
     },
