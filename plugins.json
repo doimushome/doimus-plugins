@@ -160,6 +160,16 @@
     ]
   },
   {
+    "id": "doimus-cudy",
+    "repository": "https://github.com/doimushome/doimus-cudy",
+    "license": "MIT",
+    "display_name": "Cudy",
+    "description": "Cudy routers over your LAN — local LuCI status and controls, no cloud account.",
+    "category": "Hub",
+    "icon": "📡",
+    "tags": ["cudy", "router", "lan"]
+  },
+  {
     "id": "doimus-daikin",
     "repository": "https://github.com/doimushome/doimus-daikin",
     "license": "MIT",
@@ -247,6 +257,16 @@
       "light",
       "sensor"
     ]
+  },
+  {
+    "id": "doimus-iliadbox",
+    "repository": "https://github.com/doimushome/doimus-iliadbox",
+    "license": "MIT",
+    "display_name": "IliadBox",
+    "description": "IliadBox through its local Freebox OS API — approve once on the box, no cloud account.",
+    "category": "Hub",
+    "icon": "📶",
+    "tags": ["iliadbox", "freebox", "router", "lan"]
   },
   {
     "id": "doimus-meross",
@@ -468,6 +488,16 @@
       "switch",
       "bulb"
     ]
+  },
+  {
+    "id": "doimus-vesync",
+    "repository": "https://github.com/doimushome/doimus-vesync",
+    "license": "MIT",
+    "display_name": "VeSync",
+    "description": "Levoit and Etekcity devices through the VeSync cloud — the vendor cloud is required.",
+    "category": "Switches",
+    "icon": "🔌",
+    "tags": ["vesync", "levoit", "etekcity", "cloud"]
   },
   {
     "id": "doimus-washdata",
