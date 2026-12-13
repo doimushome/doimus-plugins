@@ -89,7 +89,7 @@
       "notice": false,
       "upstreams": []
     },
-    "doimus-better-thermostat": {
+    "doimus-adaptive-thermostat": {
       "tier": "plugin",
       "license": "MIT",
       "notice": true,

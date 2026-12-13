@@ -15,6 +15,21 @@
     ]
   },
   {
+    "id": "doimus-adaptive-thermostat",
+    "repository": "https://github.com/doimushome/doimus-adaptive-thermostat",
+    "license": "MIT",
+    "display_name": "Adaptive Thermostat",
+    "description": "Inspired by Better Thermostat, Doimus v1 implements room-aware TRV correction: pairs thermostats with room sensors and window contacts, corrects setpoints, pauses heating on open windows and respects manual changes. Clean-room; no upstream code.",
+    "category": "Climate",
+    "icon": "🌡️",
+    "tags": [
+      "climate",
+      "thermostat",
+      "rooms",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-airmega",
     "repository": "https://github.com/doimushome/doimus-airmega",
     "license": "Apache-2.0",
@@ -87,21 +102,6 @@
     ]
   },
   {
-    "id": "doimus-better-thermostat",
-    "repository": "https://github.com/doimushome/doimus-better-thermostat",
-    "license": "MIT",
-    "display_name": "Better Thermostat",
-    "description": "Inspired by Better Thermostat, Doimus v1 implements room-aware TRV correction: pairs thermostats with room sensors and window contacts, corrects setpoints, pauses heating on open windows and respects manual changes. Clean-room; no upstream code.",
-    "category": "Climate",
-    "icon": "🌡️",
-    "tags": [
-      "climate",
-      "thermostat",
-      "rooms",
-      "orchestrator"
-    ]
-  },
-  {
     "id": "doimus-ble-presence",
     "repository": "https://github.com/doimushome/doimus-ble-presence",
     "license": "MIT",
@@ -167,7 +167,11 @@
     "description": "Cudy routers over your LAN — local LuCI status and controls, no cloud account.",
     "category": "Hub",
     "icon": "📡",
-    "tags": ["cudy", "router", "lan"]
+    "tags": [
+      "cudy",
+      "router",
+      "lan"
+    ]
   },
   {
     "id": "doimus-daikin",
@@ -266,7 +270,12 @@
     "description": "IliadBox through its local Freebox OS API — approve once on the box, no cloud account.",
     "category": "Hub",
     "icon": "📶",
-    "tags": ["iliadbox", "freebox", "router", "lan"]
+    "tags": [
+      "iliadbox",
+      "freebox",
+      "router",
+      "lan"
+    ]
   },
   {
     "id": "doimus-meross",
@@ -497,7 +506,12 @@
     "description": "Levoit and Etekcity devices through the VeSync cloud — the vendor cloud is required.",
     "category": "Switches",
     "icon": "🔌",
-    "tags": ["vesync", "levoit", "etekcity", "cloud"]
+    "tags": [
+      "vesync",
+      "levoit",
+      "etekcity",
+      "cloud"
+    ]
   },
   {
     "id": "doimus-washdata",
