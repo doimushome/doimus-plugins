@@ -19,7 +19,7 @@ jobs:
     outputs:
       matrix: ${{ steps.list.outputs.matrix }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v5
         with:
           node-version: 22
@@ -46,10 +46,10 @@ jobs:
       matrix:
         repo: ${{ fromJSON(needs.policy.outputs.matrix) }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           path: doimus-plugins
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           repository: doimushome/${{ matrix.repo }}
           path: ${{ matrix.repo }}
