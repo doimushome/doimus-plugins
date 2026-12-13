@@ -156,6 +156,24 @@
       "notice": false,
       "upstreams": []
     },
+    "doimus-cudy": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "ha-cudy-router",
+          "url": "https://github.com/usersaynoso/ha-cudy-router",
+          "license": "GPL-3.0",
+          "licenseFile": "LICENSE",
+          "files": [
+            "cudy.js"
+          ],
+          "gplReimplemented": true,
+          "changes": "No code from this project is included, so its licence is not shipped. The LuCI endpoint paths and login algorithm are protocol facts, observed on the router's own login page and documented in that project; this implementation was written independently for Doimus."
+        }
+      ]
+    },
     "doimus-core": {
       "tier": "core",
       "license": "Apache-2.0",
@@ -247,6 +265,12 @@
           "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The device profile and state parsing were adapted to the Doimus capability model."
         }
       ]
+    },
+    "doimus-iliadbox": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
     },
     "doimus-hue": {
       "tier": "plugin",
@@ -619,6 +643,29 @@
           "licenseFile": "LICENSE",
           "files": [],
           "changes": "Protocol reference only. No code copied."
+        }
+      ]
+    },
+    "doimus-vesync": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "tsvesync",
+          "url": "https://github.com/mickgiles/tsvesync",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "No code from either project is copied into this repository: the Doimus device mapping and lifecycle were written independently against their public APIs."
+        },
+        {
+          "name": "pyvesync",
+          "url": "https://github.com/webdjoe/pyvesync",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "No code from either project is copied into this repository: the Doimus device mapping and lifecycle were written independently against their public APIs."
         }
       ]
     },
