@@ -117,6 +117,21 @@
     ]
   },
   {
+    "id": "doimus-lan-presence",
+    "repository": "https://github.com/doimushome/doimus-lan-presence",
+    "license": "MIT",
+    "display_name": "LAN Presence",
+    "description": "Knows who's home from your Wi-Fi network — no Bluetooth needed. Works even when Bluetooth is switched off.",
+    "category": "Sensor",
+    "icon": "📶",
+    "tags": [
+      "lan",
+      "wifi",
+      "presence",
+      "occupancy"
+    ]
+  },
+  {
     "id": "doimus-bold",
     "repository": "https://github.com/doimushome/doimus-bold",
     "license": "MIT",
