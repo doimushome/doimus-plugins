@@ -117,21 +117,6 @@
     ]
   },
   {
-    "id": "doimus-lan-presence",
-    "repository": "https://github.com/doimushome/doimus-lan-presence",
-    "license": "MIT",
-    "display_name": "LAN Presence",
-    "description": "Knows who's home from your Wi-Fi network — no Bluetooth needed. Works even when Bluetooth is switched off.",
-    "category": "Sensor",
-    "icon": "📶",
-    "tags": [
-      "lan",
-      "wifi",
-      "presence",
-      "occupancy"
-    ]
-  },
-  {
     "id": "doimus-bold",
     "repository": "https://github.com/doimushome/doimus-bold",
     "license": "MIT",
@@ -234,6 +219,22 @@
     ]
   },
   {
+    "id": "doimus-ev-car",
+    "repository": "https://github.com/doimushome/doimus-ev-car",
+    "license": "MIT",
+    "display_name": "EV Charging",
+    "description": "Monitors EV charging from Daze/OCPP power and energy, estimates state of charge from the car's battery size, and alerts around 80/100%. Local intelligence; read-only, no charger control.",
+    "category": "Energy",
+    "icon": "🔋",
+    "tags": [
+      "ev",
+      "charging",
+      "charger",
+      "energy",
+      "soc"
+    ]
+  },
+  {
     "id": "doimus-google-nest",
     "repository": "https://github.com/doimushome/doimus-google-nest",
     "license": "MIT",
@@ -290,6 +291,21 @@
       "freebox",
       "router",
       "lan"
+    ]
+  },
+  {
+    "id": "doimus-lan-presence",
+    "repository": "https://github.com/doimushome/doimus-lan-presence",
+    "license": "MIT",
+    "display_name": "LAN Presence",
+    "description": "Knows who's home from your Wi-Fi network — no Bluetooth needed. Works even when Bluetooth is switched off.",
+    "category": "Sensor",
+    "icon": "📶",
+    "tags": [
+      "lan",
+      "wifi",
+      "presence",
+      "occupancy"
     ]
   },
   {
