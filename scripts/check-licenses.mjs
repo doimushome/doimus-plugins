@@ -15,6 +15,11 @@
  *   - README has a "## License" section
  *   - NOTICE exists when the policy requires one, and names every upstream
  *   - the registry entry (when the repo is a plugin) declares the same licence
+ *
+ * The `private` tier is a deployment-only record for proprietary repos that are
+ * never published as source. For those the checker inverts the test: the repo
+ * must NOT ship a canonical MIT/Apache LICENSE text and must NOT declare
+ * MIT/Apache in package.json. NOTICE obligations still apply.
  */
 
 import fs from 'node:fs';
@@ -72,11 +77,19 @@ const registry = fs.existsSync(registryPath)
 const registryById = new Map(registry.map((p) => [p.id, p]));
 
 // -- policy self-check: everything that can be judged without the fleet
+const TIERS = ['core', 'plugin', 'service', 'docs', 'private'];
+
 if (SELF) {
   for (const [repo, entry] of Object.entries(policy.repos)) {
-    if (!CANON[entry.license]) fail(repo, `unknown licence "${entry.license}"`);
-    if (!['core', 'plugin', 'service', 'docs'].includes(entry.tier)) {
+    if (!TIERS.includes(entry.tier)) {
       fail(repo, `unknown tier "${entry.tier}"`);
+    }
+    if (entry.tier === 'private') {
+      if (entry.license !== 'Proprietary') {
+        fail(repo, 'private tier must declare license "Proprietary"');
+      }
+    } else if (!CANON[entry.license]) {
+      fail(repo, `unknown licence "${entry.license}"`);
     }
     for (const up of entry.upstreams) {
       if (!up.name) fail(repo, 'an upstream has no name');
@@ -114,11 +127,23 @@ if (!SELF) for (const [repo, entry] of Object.entries(policy.repos)) {
   const dir = path.join(ROOT, repo);
   if (!fs.existsSync(dir)) { fail(repo, 'repo directory is missing'); continue; }
 
+  const isPrivate = entry.tier === 'private';
+
   // LICENSE — the fleet carries the extensionless historical name in some
   // repos and LICENSE.md in the rest; whichever exists is the licence file.
   let licensePath = path.join(dir, 'LICENSE.md');
   if (!fs.existsSync(licensePath)) licensePath = path.join(dir, 'LICENSE');
-  if (!fs.existsSync(licensePath)) {
+  if (isPrivate) {
+    // A proprietary repo must never ship a public open-source licence text.
+    if (fs.existsSync(licensePath)) {
+      const text = fs.readFileSync(licensePath, 'utf8');
+      for (const [name, canon] of Object.entries(CANON)) {
+        if (normalise(text) === normalise(canon)) {
+          fail(repo, `private repo ships a public ${name} LICENSE`);
+        }
+      }
+    }
+  } else if (!fs.existsSync(licensePath)) {
     fail(repo, 'LICENSE is missing');
   } else {
     const text = fs.readFileSync(licensePath, 'utf8');
@@ -137,7 +162,11 @@ if (!SELF) for (const [repo, entry] of Object.entries(policy.repos)) {
   const pkgPath = path.join(dir, 'package.json');
   if (fs.existsSync(pkgPath)) {
     const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf8'));
-    if (pkg.license !== entry.license) {
+    if (isPrivate) {
+      if (pkg.license === 'MIT' || pkg.license === 'Apache-2.0') {
+        fail(repo, `private repo declares the open-source licence "${pkg.license}" in package.json`);
+      }
+    } else if (pkg.license !== entry.license) {
       fail(repo, `package.json license is "${pkg.license}", expected "${entry.license}"`);
     }
   }
@@ -149,14 +178,17 @@ if (!SELF) for (const [repo, entry] of Object.entries(policy.repos)) {
     fail(repo, 'README.md is missing');
   } else {
     readme = fs.readFileSync(readmePath, 'utf8');
-    if (!/^## License\s*$/m.test(readme)) {
+    if (!isPrivate && !/^## License\s*$/m.test(readme)) {
       fail(repo, 'README.md has no "## License" section');
     }
     // Every upstream in the policy must be credited in the README too: the
     // NOTICE carries the legal obligation, the README carries the credit.
-    for (const up of entry.upstreams) {
-      if (!readme.includes(up.url)) {
-        fail(repo, `README.md does not credit the upstream ${up.url}`);
+    // Proprietary repos are unpublished, so NOTICE alone carries it there.
+    if (!isPrivate) {
+      for (const up of entry.upstreams) {
+        if (!readme.includes(up.url)) {
+          fail(repo, `README.md does not credit the upstream ${up.url}`);
+        }
       }
     }
   }
@@ -185,9 +217,11 @@ if (!SELF) for (const [repo, entry] of Object.entries(policy.repos)) {
   }
 
   // registry entry
-  const reg = registryById.get(repo);
-  if (reg && reg.license !== entry.license) {
-    fail(repo, `plugins.json declares license "${reg.license}", expected "${entry.license}"`);
+  if (!isPrivate) {
+    const reg = registryById.get(repo);
+    if (reg && reg.license !== entry.license) {
+      fail(repo, `plugins.json declares license "${reg.license}", expected "${entry.license}"`);
+    }
   }
 }
 

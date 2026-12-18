@@ -14,11 +14,17 @@
     "    no upstream           -> plugin ships MIT (the fleet default)",
     "  A dual licence may only be used where the upstream itself offers it.",
     "",
-    "tier:               core | plugin | service | docs",
+    "tier:               core | plugin | service | docs | private",
     "notice:             true when the repo must ship a NOTICE file",
     "changes:            the statement of changes, quoted in the NOTICE file",
     "gplReimplemented:   true when no upstream code is included and the upstream",
-    "                    licence is therefore not shipped"
+    "                    licence is therefore not shipped",
+    "",
+    "PRIVATE TIER (proprietary products, never published as source)",
+    "  A private repo is a deployment-only record: it must not claim MIT/Apache.",
+    "  The checker fails if a private repo ships a canonical public LICENSE text",
+    "  or declares MIT/Apache in package.json. NOTICE obligations for vendored",
+    "  third-party components (Apache §4) still apply."
   ],
   "repos": {
     "doimus-adaptive-lighting": {
@@ -133,8 +139,8 @@
       ]
     },
     "doimus-brand-book": {
-      "tier": "docs",
-      "license": "Apache-2.0",
+      "tier": "private",
+      "license": "Proprietary",
       "notice": false,
       "upstreams": []
     },
@@ -319,8 +325,8 @@
       ]
     },
     "doimus-mobile": {
-      "tier": "core",
-      "license": "Apache-2.0",
+      "tier": "private",
+      "license": "Proprietary",
       "notice": true,
       "upstreams": [
         {
@@ -403,8 +409,8 @@
       ]
     },
     "doimus-push-relay": {
-      "tier": "service",
-      "license": "MIT",
+      "tier": "private",
+      "license": "Proprietary",
       "notice": false,
       "upstreams": []
     },
@@ -696,8 +702,8 @@
       ]
     },
     "doimus-website": {
-      "tier": "core",
-      "license": "Apache-2.0",
+      "tier": "private",
+      "license": "Proprietary",
       "notice": false,
       "upstreams": []
     },
