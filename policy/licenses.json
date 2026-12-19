@@ -199,7 +199,7 @@
       "upstreams": [
         {
           "name": "NOAA Solar Calculator",
-          "url": "https://www.esrl.noaa.gov/gmd/grad/solcalc/",
+          "url": "https://gml.noaa.gov/grad/solcalc/",
           "license": "Public domain (US Government work)",
           "licenseFile": null,
           "files": [
