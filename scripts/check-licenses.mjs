@@ -172,18 +172,17 @@ if (!SELF) for (const [repo, entry] of Object.entries(policy.repos)) {
 
   // README
   const readmePath = path.join(dir, 'README.md');
-  let readme = null;
   if (!fs.existsSync(readmePath)) {
     fail(repo, 'README.md is missing');
   } else {
-    readme = fs.readFileSync(readmePath, 'utf8');
-    if (!isPrivate && !/^## License\s*$/m.test(readme)) {
-      fail(repo, 'README.md has no "## License" section');
-    }
+    const readme = fs.readFileSync(readmePath, 'utf8');
     // Every upstream in the policy must be credited in the README too: the
     // NOTICE carries the legal obligation, the README carries the credit.
     // Proprietary repos are unpublished, so NOTICE alone carries it there.
     if (!isPrivate) {
+      if (!/^## License\s*$/m.test(readme)) {
+        fail(repo, 'README.md has no "## License" section');
+      }
       for (const up of entry.upstreams) {
         if (!readme.includes(up.url)) {
           fail(repo, `README.md does not credit the upstream ${up.url}`);
