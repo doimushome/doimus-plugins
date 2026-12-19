@@ -168,6 +168,12 @@
       "notice": false,
       "upstreams": []
     },
+    "doimus-client": {
+      "tier": "docs",
+      "license": "Apache-2.0",
+      "notice": false,
+      "upstreams": []
+    },
     "doimus-cudy": {
       "tier": "plugin",
       "license": "MIT",
