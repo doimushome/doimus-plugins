@@ -43,11 +43,11 @@ const errors = [];
 const ids = [];
 
 for (const p of plugins) {
-  const label = p && p.id ? p.id : "<entry without id>";
   if (!p || typeof p !== "object") {
     errors.push("registry contains a non-object entry");
     continue;
   }
+  const label = p.id ? p.id : "<entry without id>";
   for (const key of REQUIRED) {
     if (!p[key] || typeof p[key] !== "string") {
       errors.push(`${label}: missing or non-string "${key}"`);
