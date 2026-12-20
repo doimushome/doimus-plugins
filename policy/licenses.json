@@ -796,6 +796,27 @@
           "changes": "Used as an npm dependency. The command-class to device-type mapping was aligned against its definitions; no code copied."
         }
       ]
+    },
+    "doimus-solarman": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "pysolarmanv5",
+          "url": "https://github.com/jmccrohan/pysolarmanv5",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to pysolarmanv5 for the Solarman V5 frame layout and extended for Doimus with a standalone V5 client, inverter profiles and a production-role meter. No upstream code included."
+        },
+        {
+          "name": "ha-solarman",
+          "url": "https://github.com/davidrapan/ha-solarman",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to ha-solarman for inverter register profiles and extended for Doimus with a plain-language Solar intelligence card and house-load/battery/grid details. No upstream code included."
+        }
+      ]
     }
   }
 }
