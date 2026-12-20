@@ -807,7 +807,7 @@
           "url": "https://github.com/bramstroker/homeassistant-powercalc",
           "license": "MIT",
           "licenseFile": "LICENSE",
-          "changes": "clean-room implementation written from scratch for Doimus"
+          "changes": "Referred to Powercalc as a starting reference and extended for Doimus with hidden virtual energy meters, class-based templates, gap-capped energy integration and a plain-language Intelligence status card. No upstream code included."
         }
       ]
     }
