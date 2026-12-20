@@ -19,7 +19,7 @@
     "repository": "https://github.com/doimushome/doimus-adaptive-thermostat",
     "license": "MIT",
     "display_name": "Adaptive Thermostat",
-    "description": "Inspired by Better Thermostat, Doimus v1 implements room-aware TRV correction: pairs thermostats with room sensors and window contacts, corrects setpoints, pauses heating on open windows and respects manual changes. Clean-room; no upstream code.",
+    "description": "Referred to Better Thermostat as a starting reference and extended for Doimus: room-aware TRV and air-conditioner correction with room sensors, open-window pauses and manual overrides. Clean-room; no upstream code.",
     "category": "Climate",
     "icon": "🌡️",
     "tags": [
