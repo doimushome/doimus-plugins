@@ -503,6 +503,22 @@
     ]
   },
   {
+    "id": "doimus-solarman",
+    "repository": "https://github.com/doimushome/doimus-solarman",
+    "license": "MIT",
+    "display_name": "Solarman",
+    "description": "Local Solarman stick-logger solar telemetry for Deye and Solis hybrid inverters — production, battery, grid and house load, no cloud required.",
+    "category": "Energy",
+    "icon": "🔆",
+    "tags": [
+      "energy",
+      "solar",
+      "inverter",
+      "battery",
+      "meter"
+    ]
+  },
+  {
     "id": "doimus-sonos",
     "repository": "https://github.com/doimushome/doimus-sonos",
     "license": "MIT",
