@@ -105,7 +105,7 @@
           "url": "https://github.com/KartoffelToby/better_thermostat",
           "license": "AGPL-3.0",
           "gplReimplemented": true,
-          "changes": "Clean-room reimplementation; no upstream code included"
+          "changes": "Referred to Better Thermostat as a starting reference; independent clean-room reimplementation for Doimus extended with air-conditioner support. No upstream code included."
         }
       ]
     },
@@ -815,6 +815,62 @@
           "license": "MIT",
           "licenseFile": "LICENSE",
           "changes": "Referred to ha-solarman for inverter register profiles and extended for Doimus with a plain-language Solar intelligence card and house-load/battery/grid details. No upstream code included."
+        }
+      ]
+    },
+    "doimus-charge-planner": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "evcc",
+          "url": "https://github.com/evcc-io/evcc",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to evcc as a starting reference and extended for Doimus with solar-surplus planning from the hub forecast, EV SoC target handling, manual-override pause and a plain-language Intelligence status card. No upstream code included."
+        }
+      ]
+    },
+    "doimus-power-estimate": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Powercalc",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to Powercalc as a starting reference and extended for Doimus with hidden virtual energy meters, class-based templates, gap-capped energy integration and a plain-language Intelligence status card. No upstream code included."
+        }
+      ]
+    },
+    "doimus-battery-notes": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "HA-Battery-Notes",
+          "url": "https://github.com/andrew-codechimp/HA-Battery-Notes",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to HA-Battery-Notes as a starting reference and extended for Doimus with room-aware labels, automatic replacement detection and a plain-language Intelligence status card. No upstream code included."
+        }
+      ]
+    },
+    "doimus-thermal-comfort": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Thermal Comfort",
+          "url": "https://github.com/dolezsa/thermal_comfort",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to Thermal Comfort as a starting reference and extended for Doimus with room-wide sensor averaging, waiting-room reporting and a plain-language Intelligence status card. No upstream code included."
         }
       ]
     }
