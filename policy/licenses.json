@@ -796,6 +796,20 @@
           "changes": "Used as an npm dependency. The command-class to device-type mapping was aligned against its definitions; no code copied."
         }
       ]
+    },
+    "doimus-powercalc": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Powercalc",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "clean-room implementation written from scratch for Doimus"
+        }
+      ]
     }
   }
 }
