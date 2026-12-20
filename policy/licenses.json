@@ -873,6 +873,12 @@
           "changes": "Referred to Thermal Comfort as a starting reference and extended for Doimus with room-wide sensor averaging, waiting-room reporting and a plain-language Intelligence status card. No upstream code included."
         }
       ]
+    },
+    "doimus-enphase": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
     }
   }
 }
