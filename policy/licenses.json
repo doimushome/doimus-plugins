@@ -797,6 +797,20 @@
         }
       ]
     },
+    "doimus-power-estimate": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Powercalc",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to Powercalc as a starting reference and extended for Doimus with hidden virtual energy meters, class-based templates, gap-capped energy integration and a plain-language Intelligence status card. No upstream code included."
+        }
+      ]
+    },
     "doimus-battery-notes": {
       "tier": "plugin",
       "license": "MIT",
