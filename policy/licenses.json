@@ -807,7 +807,7 @@
           "url": "https://github.com/andrew-codechimp/HA-Battery-Notes",
           "license": "MIT",
           "licenseFile": "LICENSE",
-          "changes": "clean-room implementation written from scratch for Doimus"
+          "changes": "Referred to HA-Battery-Notes as a starting reference and extended for Doimus with room-aware labels, automatic replacement detection and a plain-language Intelligence status card. No upstream code included."
         }
       ]
     },
@@ -821,7 +821,7 @@
           "url": "https://github.com/dolezsa/thermal_comfort",
           "license": "MIT",
           "licenseFile": "LICENSE",
-          "changes": "clean-room implementation written from scratch for Doimus"
+          "changes": "Referred to Thermal Comfort as a starting reference and extended for Doimus with room-wide sensor averaging, waiting-room reporting and a plain-language Intelligence status card. No upstream code included."
         }
       ]
     }

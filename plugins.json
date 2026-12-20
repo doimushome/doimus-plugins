@@ -106,7 +106,7 @@
     "repository": "https://github.com/doimushome/doimus-battery-notes",
     "license": "MIT",
     "display_name": "Battery Notes",
-    "description": "Inspired by Battery Notes, Doimus v1 tracks battery-powered devices, flags low and replace-soon batteries, and detects replacement dates. Read-only, clean-room and local.",
+    "description": "Started from Battery Notes as a reference and extended for Doimus: tracks battery-powered devices, flags low and replace-soon batteries and detects replacement dates. Read-only and local.",
     "category": "Utility",
     "icon": "🔋",
     "tags": [
@@ -520,7 +520,7 @@
     "repository": "https://github.com/doimushome/doimus-thermal-comfort",
     "license": "MIT",
     "display_name": "Thermal Comfort",
-    "description": "Inspired by Thermal Comfort, Doimus v1 computes room dew point, absolute humidity, heat index and a comfort label from your temperature and humidity sensors. Read-only, clean-room and local.",
+    "description": "Started from Thermal Comfort as a reference and extended for Doimus: computes room dew point, absolute humidity, heat index and a comfort label from your temperature and humidity sensors. Read-only and local.",
     "category": "Climate",
     "icon": "🌡️",
     "tags": [
