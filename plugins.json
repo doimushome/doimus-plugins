@@ -145,6 +145,22 @@
     ]
   },
   {
+    "id": "doimus-charge-planner",
+    "repository": "https://github.com/doimushome/doimus-charge-planner",
+    "license": "MIT",
+    "display_name": "Charge Planner",
+    "description": "Referred to evcc as a starting reference and extended for Doimus: plans EV charging on solar surplus from the hub forecast, with EV SoC target handling and manual-override pause. Read-only and local intelligence.",
+    "category": "Energy",
+    "icon": "☀️",
+    "tags": [
+      "energy",
+      "ev",
+      "solar",
+      "charger",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-cloudedge",
     "repository": "https://github.com/doimushome/doimus-cloudedge",
     "license": "MIT",
