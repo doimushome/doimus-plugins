@@ -102,6 +102,21 @@
     ]
   },
   {
+    "id": "doimus-battery-notes",
+    "repository": "https://github.com/doimushome/doimus-battery-notes",
+    "license": "MIT",
+    "display_name": "Battery Notes",
+    "description": "Started from Battery Notes as a reference and extended for Doimus: tracks battery-powered devices, flags low and replace-soon batteries and detects replacement dates. Read-only and local.",
+    "category": "Utility",
+    "icon": "🔋",
+    "tags": [
+      "battery",
+      "maintenance",
+      "sensor",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-ble-presence",
     "repository": "https://github.com/doimushome/doimus-ble-presence",
     "license": "MIT",
@@ -513,6 +528,22 @@
       "kasa",
       "camera",
       "sensor"
+    ]
+  },
+  {
+    "id": "doimus-thermal-comfort",
+    "repository": "https://github.com/doimushome/doimus-thermal-comfort",
+    "license": "MIT",
+    "display_name": "Thermal Comfort",
+    "description": "Started from Thermal Comfort as a reference and extended for Doimus: computes room dew point, absolute humidity, heat index and a comfort label from your temperature and humidity sensors. Read-only and local.",
+    "category": "Climate",
+    "icon": "🌡️",
+    "tags": [
+      "climate",
+      "comfort",
+      "humidity",
+      "dew-point",
+      "orchestrator"
     ]
   },
   {
