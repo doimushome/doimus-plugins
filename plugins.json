@@ -385,6 +385,21 @@
     ]
   },
   {
+    "id": "doimus-power-estimate",
+    "repository": "https://github.com/doimushome/doimus-power-estimate",
+    "license": "MIT",
+    "display_name": "Power Estimate",
+    "description": "Estimates power and cumulative energy for un-metered lights, fans and speakers and publishes hidden virtual meters for the hub's energy views. Read-only, clean-room and local; inspired by Powercalc.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "energy",
+      "power",
+      "estimate",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-presence-simulation",
     "repository": "https://github.com/doimushome/doimus-presence-simulation",
     "license": "MIT",
