@@ -105,7 +105,7 @@
           "url": "https://github.com/KartoffelToby/better_thermostat",
           "license": "AGPL-3.0",
           "gplReimplemented": true,
-          "changes": "Clean-room reimplementation; no upstream code included"
+          "changes": "Referred to Better Thermostat as a starting reference; independent clean-room reimplementation for Doimus extended with air-conditioner support. No upstream code included."
         }
       ]
     },
