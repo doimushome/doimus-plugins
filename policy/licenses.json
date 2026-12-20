@@ -797,6 +797,20 @@
         }
       ]
     },
+    "doimus-charge-planner": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "evcc",
+          "url": "https://github.com/evcc-io/evcc",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to evcc as a starting reference and extended for Doimus with solar-surplus planning from the hub forecast, EV SoC target handling, manual-override pause and a plain-language Intelligence status card. No upstream code included."
+        }
+      ]
+    },
     "doimus-power-estimate": {
       "tier": "plugin",
       "license": "MIT",
