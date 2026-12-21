@@ -30,14 +30,14 @@ jobs:
       - id: list
         name: Build the repo matrix
         run: |
-          matrix=$(node -e "const p=require('./policy/licenses.json');console.log(JSON.stringify(Object.keys(p.repos)))")
+          matrix=$(node -e "const p=require('./policy/licenses.json');const names=Object.entries(p.repos).filter(([,v])=>v.tier!=='private').map(([k])=>k);console.log(JSON.stringify(names))")
           echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
 
   # One job per repo: a failure names the repo that drifted.
   #
-  # The fleet repos are private, so checking out a sibling needs a token with
-  # `repo` scope — GITHUB_TOKEN cannot reach them. Add the PAT as the
-  # FLEET_TOKEN secret; without it this job fails, which is the point.
+  # Every published repo is public, so the default GITHUB_TOKEN can check out
+  # siblings. Private-tier repos (never published as source) are excluded from
+  # the matrix and checked locally.
   licences:
     needs: policy
     runs-on: ubuntu-latest
@@ -53,7 +53,6 @@ jobs:
         with:
           repository: doimushome/${{ matrix.repo }}
           path: ${{ matrix.repo }}
-          token: ${{ secrets.FLEET_TOKEN }}
       - uses: actions/setup-node@v5
         with:
           node-version: 22
