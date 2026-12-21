@@ -235,6 +235,21 @@
     ]
   },
   {
+    "id": "doimus-dashboard",
+    "repository": "https://github.com/doimushome/doimus-dashboard",
+    "license": "MIT",
+    "display_name": "Dashboard",
+    "description": "A customizable HTML5 dashboard for your hub — live WebSocket state, room views, device controls, and cards you can rearrange, restyle or extend with custom JavaScript.",
+    "category": "Hub",
+    "icon": "🖥️",
+    "tags": [
+      "dashboard",
+      "web",
+      "ui",
+      "custom-cards"
+    ]
+  },
+  {
     "id": "doimus-daze",
     "repository": "https://github.com/doimushome/doimus-daze",
     "license": "MIT",

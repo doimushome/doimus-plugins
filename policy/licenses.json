@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-21",
+  "updated": "2026-12-21",
   "holder": "Matteo Crippa",
   "comment": [
     "Single source of truth for the fleet's licensing. The public /licensing page and",
@@ -223,6 +223,23 @@
             "index.js"
           ],
           "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The local HTTP control and sensor calls were adapted to the Doimus plugin lifecycle and the comma-separated response format was re-parsed against the unit's own responses."
+        }
+      ]
+    },
+    "doimus-dashboard": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "js-yaml",
+          "url": "https://github.com/nodeca/js-yaml",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [
+            "web/vendor/js-yaml.mjs"
+          ],
+          "changes": "Vendored the browser ESM build unmodified for parsing and validating dashboard YAML in the browser and in the plugin's config endpoint."
         }
       ]
     },
