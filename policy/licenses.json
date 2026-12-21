@@ -846,6 +846,12 @@
         }
       ]
     },
+    "doimus-backup": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
     "doimus-battery-notes": {
       "tier": "plugin",
       "license": "MIT",
