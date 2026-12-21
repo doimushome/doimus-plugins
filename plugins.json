@@ -102,21 +102,6 @@
     ]
   },
   {
-    "id": "doimus-backup",
-    "repository": "https://github.com/doimushome/doimus-backup",
-    "license": "MIT",
-    "display_name": "Backup",
-    "description": "Scheduled hub backups to S3-compatible storage, WebDAV, Google Drive or Dropbox — safe or encrypted migration archives at a local time you choose.",
-    "category": "Hub",
-    "icon": "💾",
-    "tags": [
-      "backup",
-      "schedule",
-      "hub",
-      "storage"
-    ]
-  },
-  {
     "id": "doimus-battery-notes",
     "repository": "https://github.com/doimushome/doimus-battery-notes",
     "license": "MIT",
