@@ -45,6 +45,22 @@
     ]
   },
   {
+    "id": "doimus-air-quality",
+    "repository": "https://github.com/doimushome/doimus-air-quality",
+    "license": "MIT",
+    "display_name": "Air Quality",
+    "description": "Local air-quality and humidity intelligence: room PM2.5/CO2/humidity view with purifier and humidifier control, hysteresis and a manual-override pause.",
+    "category": "Air Quality",
+    "icon": "🌬️",
+    "tags": [
+      "air",
+      "quality",
+      "humidity",
+      "purifier",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-airmega",
     "repository": "https://github.com/doimushome/doimus-airmega",
     "license": "Apache-2.0",
@@ -191,6 +207,22 @@
     ]
   },
   {
+    "id": "doimus-climate-planner",
+    "repository": "https://github.com/doimushome/doimus-climate-planner",
+    "license": "MIT",
+    "display_name": "Climate Planner",
+    "description": "Forecast-aware climate setpoint planner: mild-weather heating compensation, pre-cooling before a hot peak and free cooling with open windows. Stays read-only when Adaptive Thermostat is present.",
+    "category": "Climate",
+    "icon": "🌤️",
+    "tags": [
+      "climate",
+      "forecast",
+      "thermostat",
+      "weather",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-cloudedge",
     "repository": "https://github.com/doimushome/doimus-cloudedge",
     "license": "MIT",
@@ -235,6 +267,22 @@
     ]
   },
   {
+    "id": "doimus-daily-briefing",
+    "repository": "https://github.com/doimushome/doimus-daily-briefing",
+    "license": "MIT",
+    "display_name": "Daily Briefing",
+    "description": "Read-only daily home digest: weather, waste collection, presence, energy and the attention items raised by the other intelligence cards.",
+    "category": "Utility",
+    "icon": "📋",
+    "tags": [
+      "briefing",
+      "weather",
+      "energy",
+      "digest",
+      "intelligence"
+    ]
+  },
+  {
     "id": "doimus-daze",
     "repository": "https://github.com/doimushome/doimus-daze",
     "license": "MIT",
@@ -248,6 +296,22 @@
       "ev",
       "charger",
       "wallbox"
+    ]
+  },
+  {
+    "id": "doimus-energy-optimizer",
+    "repository": "https://github.com/doimushome/doimus-energy-optimizer",
+    "license": "MIT",
+    "display_name": "Energy Optimizer",
+    "description": "Local flexible-load energy optimizer: runs chosen plugs and appliances on solar surplus or cheap tariff hours, with run time, daily limit and manual-override pause.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "energy",
+      "solar",
+      "tariff",
+      "plugs",
+      "orchestrator"
     ]
   },
   {
@@ -325,6 +389,22 @@
     ]
   },
   {
+    "id": "doimus-house-rhythm",
+    "repository": "https://github.com/doimushome/doimus-house-rhythm",
+    "license": "MIT",
+    "display_name": "House Rhythm",
+    "description": "Read-only pattern-watch intelligence: learns the home's daily energy, movement and switch-on rhythm and flags open windows, lights left on while away, energy spikes and routines worth automating.",
+    "category": "Utility",
+    "icon": "🏡",
+    "tags": [
+      "insights",
+      "anomaly",
+      "energy",
+      "automation",
+      "intelligence"
+    ]
+  },
+  {
     "id": "doimus-hue",
     "repository": "https://github.com/doimushome/doimus-hue",
     "license": "Apache-2.0",
@@ -367,6 +447,22 @@
       "wifi",
       "presence",
       "occupancy"
+    ]
+  },
+  {
+    "id": "doimus-maintenance",
+    "repository": "https://github.com/doimushome/doimus-maintenance",
+    "license": "MIT",
+    "display_name": "Maintenance",
+    "description": "Local maintenance tracker: filter and consumable life from device state plus user-defined tasks with intervals, due dates and a mark-done action.",
+    "category": "Utility",
+    "icon": "🧰",
+    "tags": [
+      "maintenance",
+      "filters",
+      "reminders",
+      "utility",
+      "intelligence"
     ]
   },
   {
