@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-21",
+  "updated": "2026-12-24",
   "holder": "Matteo Crippa",
   "comment": [
     "Single source of truth for the fleet's licensing. The public /licensing page and",
@@ -881,6 +881,48 @@
       ]
     },
     "doimus-enphase": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-adaptive-covers": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-access-watch": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-cleaning-planner": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-device-health": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-energy-advisor": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-garden": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-water-watch": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
