@@ -927,6 +927,42 @@
       "license": "MIT",
       "notice": false,
       "upstreams": []
+    },
+    "doimus-air-quality": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-climate-planner": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-daily-briefing": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-energy-optimizer": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-house-rhythm": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-maintenance": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
     }
   }
 }
