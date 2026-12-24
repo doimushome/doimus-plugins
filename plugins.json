@@ -11,7 +11,8 @@
       "lighting",
       "circadian",
       "adaptive-lighting",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -26,7 +27,8 @@
       "climate",
       "thermostat",
       "rooms",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -41,7 +43,8 @@
       "climate",
       "water-heater",
       "heating",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -57,7 +60,8 @@
       "quality",
       "humidity",
       "purifier",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -86,7 +90,8 @@
       "security",
       "alarm",
       "sensors",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -144,7 +149,8 @@
       "battery",
       "maintenance",
       "sensor",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -203,7 +209,8 @@
       "ev",
       "solar",
       "charger",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -219,7 +226,8 @@
       "forecast",
       "thermostat",
       "weather",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -311,7 +319,8 @@
       "solar",
       "tariff",
       "plugs",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -553,7 +562,8 @@
       "energy",
       "power",
       "estimate",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -568,7 +578,8 @@
       "presence",
       "automation",
       "lights",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
@@ -701,7 +712,8 @@
       "comfort",
       "humidity",
       "dew-point",
-      "orchestrator"
+      "orchestrator",
+      "intelligence"
     ]
   },
   {
