@@ -103,6 +103,21 @@
     ]
   },
   {
+    "id": "doimus-aqara",
+    "repository": "https://github.com/doimushome/doimus-aqara",
+    "display_name": "Aqara",
+    "description": "Local Aqara / Lumi gateways over your LAN — sub-devices without the Mi Cloud.",
+    "category": "Hub",
+    "icon": "🏠",
+    "tags": [
+      "aqara",
+      "lumi",
+      "gateway",
+      "lan"
+    ],
+    "license": "MIT"
+  },
+  {
     "id": "doimus-ariston-heater",
     "repository": "https://github.com/doimushome/doimus-ariston-heater",
     "license": "MIT",
@@ -147,6 +162,21 @@
     ]
   },
   {
+    "id": "doimus-blink",
+    "repository": "https://github.com/doimushome/doimus-blink",
+    "display_name": "Blink",
+    "description": "Amazon Blink cameras — snapshots, motion, battery and arming through the Blink cloud.",
+    "category": "Security",
+    "icon": "📷",
+    "tags": [
+      "blink",
+      "camera",
+      "amazon",
+      "security"
+    ],
+    "license": "MIT"
+  },
+  {
     "id": "doimus-bold",
     "repository": "https://github.com/doimushome/doimus-bold",
     "license": "MIT",
@@ -173,6 +203,21 @@
       "broadlink",
       "remote"
     ]
+  },
+  {
+    "id": "doimus-camera-rtsp",
+    "repository": "https://github.com/doimushome/doimus-camera-rtsp",
+    "display_name": "RTSP Camera",
+    "description": "Generic RTSP / ONVIF and HTTP-JPEG cameras — add any camera without a vendor plugin.",
+    "category": "Security",
+    "icon": "🎥",
+    "tags": [
+      "camera",
+      "rtsp",
+      "onvif",
+      "ffmpeg"
+    ],
+    "license": "Apache-2.0"
   },
   {
     "id": "doimus-charge-planner",
@@ -249,6 +294,21 @@
       "charger",
       "wallbox"
     ]
+  },
+  {
+    "id": "doimus-ecovacs",
+    "repository": "https://github.com/doimushome/doimus-ecovacs",
+    "display_name": "Ecovacs",
+    "description": "Ecovacs Deebot vacuums through the Ecovacs cloud — clean, pause, dock and battery.",
+    "category": "Appliances",
+    "icon": "🧹",
+    "tags": [
+      "ecovacs",
+      "deebot",
+      "vacuum",
+      "robot"
+    ],
+    "license": "MIT"
   },
   {
     "id": "doimus-enphase",
@@ -368,6 +428,21 @@
       "presence",
       "occupancy"
     ]
+  },
+  {
+    "id": "doimus-lg-webos",
+    "repository": "https://github.com/doimushome/doimus-lg-webos",
+    "display_name": "LG webOS TV",
+    "description": "LG webOS TVs over your LAN — power, volume, inputs and apps, no cloud account.",
+    "category": "Appliances",
+    "icon": "📺",
+    "tags": [
+      "lg",
+      "webos",
+      "tv",
+      "smart-tv"
+    ],
+    "license": "MIT"
   },
   {
     "id": "doimus-meross",
@@ -577,6 +652,21 @@
     ]
   },
   {
+    "id": "doimus-tado",
+    "repository": "https://github.com/doimushome/doimus-tado",
+    "display_name": "tado",
+    "description": "tado thermostats and hot water through the tado cloud — rooms, targets and schedules.",
+    "category": "Climate",
+    "icon": "🌡️",
+    "tags": [
+      "tado",
+      "thermostat",
+      "heating",
+      "hot-water"
+    ],
+    "license": "MIT"
+  },
+  {
     "id": "doimus-tapo-kasa",
     "repository": "https://github.com/doimushome/doimus-tapo-kasa",
     "license": "Apache-2.0",
@@ -591,6 +681,21 @@
       "camera",
       "sensor"
     ]
+  },
+  {
+    "id": "doimus-tasmota",
+    "repository": "https://github.com/doimushome/doimus-tasmota",
+    "display_name": "Tasmota",
+    "description": "Tasmota devices over your LAN — relays, dimmers, sensors and energy meters, auto-discovered.",
+    "category": "Hub",
+    "icon": "🔧",
+    "tags": [
+      "tasmota",
+      "esp32",
+      "relay",
+      "local"
+    ],
+    "license": "Apache-2.0"
   },
   {
     "id": "doimus-thermal-comfort",

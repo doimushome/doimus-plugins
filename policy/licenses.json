@@ -885,6 +885,183 @@
       "license": "MIT",
       "notice": false,
       "upstreams": []
+    },
+    "doimus-aqara": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-aqara",
+          "url": "https://github.com/snOOrz/homebridge-aqara",
+          "license": "ISC",
+          "licenseFrom": "npm package metadata (package.json declares ISC; the repository carries no LICENSE file)",
+          "files": [],
+          "changes": "This plugin shares no code with homebridge-aqara. The Homebridge\naccessory layer was replaced entirely by the Doimus native plugin API\n(registerDevice / updateDeviceState / onCommand / onAction). The gateway\ntransport was rewritten: one UDP socket per gateway with a serialised\nrequest queue, a multicast receiver for pushed reports, protocol-version\ndetection, event-driven state plus a guarded poll fallback, per-gateway\nkeystore-free multi-gateway support, stable device ids, and an explicit\nmodel table. No file, function or line of homebridge-aqara was copied."
+        },
+        {
+          "name": "aqara-dotnet-sdk",
+          "url": "https://github.com/eltonfan/aqara-dotnet-sdk",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Protocol references consulted (facts only, no code included)"
+        },
+        {
+          "name": "PyXiaomiGateway",
+          "url": "https://github.com/Danielhiversen/PyXiaomiGateway",
+          "license": "MIT",
+          "licenseFile": "License.txt",
+          "files": [],
+          "changes": "Protocol references consulted (facts only, no code included)"
+        },
+        {
+          "name": "home-assistant/core (xiaomi_aqara)",
+          "url": "https://github.com/home-assistant/core",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "files": [],
+          "changes": "Protocol references consulted (facts only, no code included)"
+        },
+        {
+          "name": "Aqara-LANLink",
+          "url": "https://github.com/absent42/Aqara-LANLink",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Protocol references consulted (facts only, no code included)"
+        }
+      ]
+    },
+    "doimus-blink": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-blink-security",
+          "url": "https://github.com/BitWise-0x/homebridge-blink-security",
+          "license": "GPL-3.0",
+          "gplReimplemented": true,
+          "files": [],
+          "changes": "Protocol reference only. No code from this project is included; the\nimplementation was written independently for Doimus."
+        },
+        {
+          "name": "homebridge-blink-for-home",
+          "url": "https://github.com/colinbendell/homebridge-blink-for-home",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Protocol reference only. No code from this project is included; the\nimplementation was written independently for Doimus."
+        },
+        {
+          "name": "blinkpy",
+          "url": "https://github.com/fronzbot/blinkpy",
+          "license": "MIT",
+          "licenseFile": "LICENSE.md",
+          "files": [],
+          "changes": "Protocol reference only. No code from this project is included; the\nimplementation was written independently for Doimus."
+        }
+      ]
+    },
+    "doimus-camera-rtsp": {
+      "tier": "plugin",
+      "license": "Apache-2.0",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-camera-ffmpeg",
+          "url": "https://github.com/Sunoo/homebridge-camera-ffmpeg",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "homebridge-camera-ffmpeg is the upstream reference for what a generic camera\nplugin has to do — resolve an ffmpeg binary, pull an RTSP stream through it,\npublish JPEG frames, and expose snapshot plus live view. This plugin was\ndesigned from that feature set and from the documented RTSP/MJPEG and ONVIF\nprotocols. No upstream source file, module or fragment is copied, adapted or\nported: there is no shared code, and none of the upstream Homebridge accessory\nlayer exists here."
+        }
+      ]
+    },
+    "doimus-ecovacs": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-ecovacs",
+          "url": "https://github.com/homebridge-plugins/homebridge-ecovacs",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Modified for Doimus: the Homebridge accessory layer was not ported at all. The\nDoimus plugin registers a single `vacuum` device per robot through the Doimus\nnative plugin API, and the implementation here is written independently against\nthe protocol. No upstream code is included."
+        },
+        {
+          "name": "ecovacs-deebot.js",
+          "url": "https://github.com/mrbungle64/ecovacs-deebot.js",
+          "license": "GPL-3.0",
+          "gplReimplemented": true,
+          "files": [],
+          "changes": "Protocol reference only; GPL-3.0; no code included; implementation written\nindependently."
+        }
+      ]
+    },
+    "doimus-lg-webos": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-webos-tv",
+          "url": "https://github.com/merdok/homebridge-webos-tv",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "No code included — protocol reference only."
+        },
+        {
+          "name": "homebridge-lgwebos-tv",
+          "url": "https://github.com/grzegorz914/homebridge-lgwebos-tv",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "No code included — protocol reference only."
+        }
+      ]
+    },
+    "doimus-tado": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-tado",
+          "url": "https://github.com/homebridge-plugins/homebridge-tado",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Nothing was ported. The HomeKit accessory layer that homebridge-tado builds on\n  Homebridge does not exist here: this plugin is written against the Doimus\n  native plugin API (devices, capability allowlists, `metadata.ui` descriptors,\n  `onCommand`/`onAction`), which is a different device model. The sign-in flow,\n  the API client, the zone mapping and the device registration were written from\n  scratch for that model. The two implementations differ in behaviour as well:\n  this plugin discovers every zone of every home on its own, registers hot-water\n  zones as water heaters, publishes the radiator's heating power, stores the\n  session under the hub's data directory and exposes a one-step browser sign-in."
+        }
+      ]
+    },
+    "doimus-tasmota": {
+      "tier": "plugin",
+      "license": "Apache-2.0",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "homebridge-tasmota",
+          "url": "https://github.com/NorthernMan54/homebridge-tasmota",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Reference only — no code copied. The upstream LICENSE file carries no copyright\nline (it is the unmodified Apache-2.0 template); its licence text follows."
+        },
+        {
+          "name": "homebridge-tasmota-control",
+          "url": "https://github.com/grzegorz914/homebridge-tasmota-control",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "files": [],
+          "changes": "Reference only — no code copied."
+        }
+      ]
     }
   }
 }
