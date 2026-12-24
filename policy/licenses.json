@@ -109,6 +109,12 @@
         }
       ]
     },
+    "doimus-adaptive-water-heater": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
     "doimus-ble-presence": {
       "tier": "plugin",
       "license": "MIT",

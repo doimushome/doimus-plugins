@@ -30,6 +30,21 @@
     ]
   },
   {
+    "id": "doimus-adaptive-water-heater",
+    "repository": "https://github.com/doimushome/doimus-adaptive-water-heater",
+    "license": "MIT",
+    "display_name": "Adaptive Water Heater",
+    "description": "Weather-aware water-heater optimisation: ties the hot-water target to the outside temperature, picks the cheapest heating mode and respects hand changes. Runs locally over any water heater that exposes its own controls.",
+    "category": "Climate",
+    "icon": "💧",
+    "tags": [
+      "climate",
+      "water-heater",
+      "heating",
+      "orchestrator"
+    ]
+  },
+  {
     "id": "doimus-airmega",
     "repository": "https://github.com/doimushome/doimus-airmega",
     "license": "Apache-2.0",
