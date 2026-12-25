@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "holder": "Matteo Crippa",
   "comment": [
     "Single source of truth for the fleet's licensing. The public /licensing page and",
@@ -931,6 +931,55 @@
       "license": "MIT",
       "notice": false,
       "upstreams": []
+    },
+    "doimus-v2c": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant v2c integration",
+          "url": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/v2c",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Home Assistant integration as a protocol reference; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "pytrydan",
+          "url": "https://github.com/dgomes/pytrydan",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to pytrydan for the Trydan local API field names and enums; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "V2C_trydan",
+          "url": "https://github.com/Carbanog/V2C_trydan",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the community integration for firmware JSON quirks and field behaviour; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
+    },
+    "doimus-tesla-wall-connector": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant tesla_wall_connector integration",
+          "url": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/tesla_wall_connector",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Home Assistant integration as a protocol reference; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "tesla-wall-connector",
+          "url": "https://github.com/einarhauks/tesla-wall-connector",
+          "license": "MIT",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Python library for the local API fields and power calculation; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
     }
   }
 }
