@@ -1,22 +1,5 @@
 [
   {
-    "id": "doimus-access-watch",
-    "repository": "https://github.com/doimushome/doimus-access-watch",
-    "license": "MIT",
-    "display_name": "Access Watch",
-    "description": "Access awareness for locks, doors, garage and doorbells: unlocked-lock and open-door alerts while away or at night, away entry events and optional auto-lock.",
-    "category": "Security",
-    "icon": "🔐",
-    "tags": [
-      "locks",
-      "doors",
-      "garage",
-      "doorbell",
-      "security",
-      "intelligence"
-    ]
-  },
-  {
     "id": "doimus-adaptive-covers",
     "repository": "https://github.com/doimushome/doimus-adaptive-covers",
     "license": "MIT",
@@ -88,16 +71,18 @@
     "repository": "https://github.com/doimushome/doimus-air-quality",
     "license": "MIT",
     "display_name": "Air Quality",
-    "description": "Local air-quality and humidity intelligence: room PM2.5/CO2/humidity view with purifier and humidifier control, hysteresis and a manual-override pause.",
+    "description": "Local air-quality, humidity and comfort intelligence: room PM2.5/CO2/humidity/dew-point/comfort view with purifier and humidifier control and a manual-override pause.",
     "category": "Air Quality",
     "icon": "🌬️",
     "tags": [
       "air",
-      "quality",
+      "comfort",
+      "dew-point",
       "humidity",
-      "purifier",
+      "intelligence",
       "orchestrator",
-      "intelligence"
+      "purifier",
+      "quality"
     ]
   },
   {
@@ -355,22 +340,6 @@
       "health",
       "connectivity",
       "signal",
-      "intelligence"
-    ]
-  },
-  {
-    "id": "doimus-energy-advisor",
-    "repository": "https://github.com/doimushome/doimus-energy-advisor",
-    "license": "MIT",
-    "display_name": "Energy Advisor",
-    "description": "Billing-period energy cost and forecast with budget status, solar self-consumption and today's top consuming device.",
-    "category": "Energy",
-    "icon": "📊",
-    "tags": [
-      "energy",
-      "budget",
-      "forecast",
-      "solar",
       "intelligence"
     ]
   },
@@ -782,23 +751,6 @@
       "kasa",
       "camera",
       "sensor"
-    ]
-  },
-  {
-    "id": "doimus-thermal-comfort",
-    "repository": "https://github.com/doimushome/doimus-thermal-comfort",
-    "license": "MIT",
-    "display_name": "Thermal Comfort",
-    "description": "Started from Thermal Comfort as a reference and extended for Doimus: computes room dew point, absolute humidity, heat index and a comfort label from your temperature and humidity sensors. Read-only and local.",
-    "category": "Climate",
-    "icon": "🌡️",
-    "tags": [
-      "climate",
-      "comfort",
-      "humidity",
-      "dew-point",
-      "orchestrator",
-      "intelligence"
     ]
   },
   {

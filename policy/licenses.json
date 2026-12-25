@@ -866,20 +866,6 @@
         }
       ]
     },
-    "doimus-thermal-comfort": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": true,
-      "upstreams": [
-        {
-          "name": "Thermal Comfort",
-          "url": "https://github.com/dolezsa/thermal_comfort",
-          "license": "MIT",
-          "licenseFile": "LICENSE",
-          "changes": "Referred to Thermal Comfort as a starting reference and extended for Doimus with room-wide sensor averaging, waiting-room reporting and a plain-language Intelligence status card. No upstream code included."
-        }
-      ]
-    },
     "doimus-enphase": {
       "tier": "plugin",
       "license": "MIT",
@@ -892,12 +878,6 @@
       "notice": false,
       "upstreams": []
     },
-    "doimus-access-watch": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
-    },
     "doimus-cleaning-planner": {
       "tier": "plugin",
       "license": "MIT",
@@ -905,12 +885,6 @@
       "upstreams": []
     },
     "doimus-device-health": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
-    },
-    "doimus-energy-advisor": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
