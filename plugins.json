@@ -754,6 +754,22 @@
     ]
   },
   {
+    "id": "doimus-tesla-wall-connector",
+    "repository": "https://github.com/doimushome/doimus-tesla-wall-connector",
+    "license": "MIT",
+    "display_name": "Tesla Wall Connector",
+    "description": "Tesla Wall Connector (Gen 3) local monitoring over its read-only HTTP API — power, currents, session energy and temperatures, no cloud account. Referred to the Home Assistant tesla_wall_connector integration as a starting reference.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "tesla",
+      "wall-connector",
+      "ev",
+      "charger",
+      "wallbox"
+    ]
+  },
+  {
     "id": "doimus-tradfri",
     "repository": "https://github.com/doimushome/doimus-tradfri",
     "license": "MIT",
@@ -780,6 +796,22 @@
       "smart-life",
       "switch",
       "bulb"
+    ]
+  },
+  {
+    "id": "doimus-v2c",
+    "repository": "https://github.com/doimushome/doimus-v2c",
+    "license": "MIT",
+    "display_name": "V2C",
+    "description": "V2C Trydan EV chargers over the local HTTP API — charging control, current limit and session metering without a cloud account. Referred to the Home Assistant v2c integration as a starting reference.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "v2c",
+      "trydan",
+      "ev",
+      "charger",
+      "wallbox"
     ]
   },
   {
