@@ -934,12 +934,6 @@
       "notice": false,
       "upstreams": []
     },
-    "doimus-climate-planner": {
-      "tier": "plugin",
-      "license": "MIT",
-      "notice": false,
-      "upstreams": []
-    },
     "doimus-daily-briefing": {
       "tier": "plugin",
       "license": "MIT",
