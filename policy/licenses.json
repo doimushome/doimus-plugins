@@ -1120,6 +1120,27 @@
           "changes": "Consulted for `/override` request payload shapes and mode 3/EVSE state codes. No upstream code included."
         }
       ]
+    },
+    "doimus-ohme": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant ohme integration",
+          "url": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/ohme",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Home Assistant integration for the entity model, control set and coordinator cadence; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "ohmepy",
+          "url": "https://github.com/dan-r/ohmepy",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to ohmepy for the Ohme authentication flow, API endpoints, charge session fields and mode/status enums; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
     }
   }
 }

@@ -639,6 +639,21 @@
     ]
   },
   {
+    "id": "doimus-ohme",
+    "repository": "https://github.com/doimushome/doimus-ohme",
+    "license": "MIT",
+    "display_name": "Ohme",
+    "description": "Ohme EV chargers via the Ohme cloud API — charging control, max charge, target charge level and live status when no local API is available.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "ohme",
+      "ev",
+      "charger",
+      "wallbox"
+    ]
+  },
+  {
     "id": "doimus-onecta",
     "repository": "https://github.com/doimushome/doimus-onecta",
     "license": "Apache-2.0",
