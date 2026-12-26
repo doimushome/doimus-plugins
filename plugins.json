@@ -130,6 +130,23 @@
     ]
   },
   {
+    "id": "doimus-alfen",
+    "repository": "https://github.com/doimushome/doimus-alfen",
+    "license": "MIT",
+    "display_name": "Alfen",
+    "description": "Alfen Eve NG9xx charging stations over local Modbus TCP — charging control, current limit, phase mode and live meter data without a cloud account.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "alfen",
+      "eve",
+      "ev",
+      "charger",
+      "wallbox",
+      "modbus"
+    ]
+  },
+  {
     "id": "doimus-aprica",
     "repository": "https://github.com/doimushome/doimus-aprica",
     "license": "MIT",
@@ -423,6 +440,22 @@
     ]
   },
   {
+    "id": "doimus-goe",
+    "repository": "https://github.com/doimushome/doimus-goe",
+    "license": "MIT",
+    "display_name": "go-e",
+    "description": "go-e charger over the local HTTP API v2 — charging control, current limit, energy and PV-surplus telemetry without a cloud account.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "go-e",
+      "goecharger",
+      "ev",
+      "charger",
+      "wallbox"
+    ]
+  },
+  {
     "id": "doimus-google-nest",
     "repository": "https://github.com/doimushome/doimus-google-nest",
     "license": "MIT",
@@ -495,6 +528,23 @@
       "freebox",
       "router",
       "lan"
+    ]
+  },
+  {
+    "id": "doimus-keba",
+    "repository": "https://github.com/doimushome/doimus-keba",
+    "license": "MIT",
+    "display_name": "Keba",
+    "description": "Keba KeContact P20/P30 (including BMW Wallbox) over the local UDP Smart Home Interface — charging control, current limit and metering without a cloud account.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "keba",
+      "kecontact",
+      "ev",
+      "charger",
+      "wallbox",
+      "bmw"
     ]
   },
   {
@@ -605,6 +655,21 @@
     ]
   },
   {
+    "id": "doimus-openevse",
+    "repository": "https://github.com/doimushome/doimus-openevse",
+    "license": "MIT",
+    "display_name": "OpenEVSE",
+    "description": "OpenEVSE charging stations over the local HTTP API — charging control, current limit, solar divert mode and live metering without a cloud account.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "openevse",
+      "ev",
+      "charger",
+      "wallbox"
+    ]
+  },
+  {
     "id": "doimus-power-estimate",
     "repository": "https://github.com/doimushome/doimus-power-estimate",
     "license": "MIT",
@@ -691,6 +756,23 @@
       "shelly",
       "relay",
       "sensor"
+    ]
+  },
+  {
+    "id": "doimus-silla-prism",
+    "repository": "https://github.com/doimushome/doimus-silla-prism",
+    "license": "MIT",
+    "display_name": "Silla Prism",
+    "description": "Silla Prism EV chargers over local MQTT — charging control, current limit, energy and session telemetry via a local MQTT broker.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "silla",
+      "prism",
+      "ev",
+      "charger",
+      "wallbox",
+      "mqtt"
     ]
   },
   {
@@ -827,6 +909,22 @@
       "levoit",
       "etekcity",
       "cloud"
+    ]
+  },
+  {
+    "id": "doimus-wallbox",
+    "repository": "https://github.com/doimushome/doimus-wallbox",
+    "license": "MIT",
+    "display_name": "Wallbox",
+    "description": "Wallbox (Pulsar, Commander, Copper) via the MyWallbox cloud — charging control, current limit, lock and energy monitoring when no local API is available.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "wallbox",
+      "mywallbox",
+      "pulsar",
+      "ev",
+      "charger"
     ]
   },
   {

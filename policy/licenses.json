@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "holder": "Matteo Crippa",
   "comment": [
     "Single source of truth for the fleet's licensing. The public /licensing page and",
@@ -978,6 +978,146 @@
           "license": "MIT",
           "licenseFile": "LICENSE.md",
           "changes": "Referred to the Python library for the local API fields and power calculation; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
+    },
+    "doimus-goe": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant go-e APIv2 integration",
+          "url": "https://github.com/marq24/ha-goecharger-api2",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Home Assistant APIv2 integration for the go-e API keys, transport options and charge-control semantics; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "homeassistant-goecharger-mqtt",
+          "url": "https://github.com/syssi/homeassistant-goecharger-mqtt",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the MQTT integration for the go-e API key catalogue and state field meanings; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
+    },
+    "doimus-keba": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant keba integration",
+          "url": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/keba",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Home Assistant integration for the UDP command set and state model; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "keba-kecontact",
+          "url": "https://github.com/dannerph/keba-kecontact",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to keba-kecontact for the report field names and unit conversions; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
+    },
+    "doimus-wallbox": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant wallbox integration",
+          "url": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/wallbox",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Home Assistant integration for the charger status model, entity mapping and portal polling cadence; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "wallbox Python library",
+          "url": "https://github.com/cliviu74/wallbox",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the wallbox library for the MyWallbox sign-in, token refresh and remote-action payloads; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
+    },
+    "doimus-silla-prism": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant silla_prism integration",
+          "url": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/silla_prism",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Home Assistant integration for the entity model and status vocabulary; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "pysillaprism",
+          "url": "https://github.com/ebaschiera/pysillaprism",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to pysillaprism for the Prism MQTT topic names, parsing rules and command payloads; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
+    },
+    "doimus-alfen": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Alfen Modbus Home Assistant integration",
+          "url": "https://github.com/ThaStealth/alfen_modbus",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the Home Assistant integration for the register map, mode-3 status mapping and setpoint renewal behaviour; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "alfen-modbus",
+          "url": "https://github.com/darkrain-nl/alfen-modbus",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to alfen-modbus for the typed register layout and setpoint validity rules; independent reimplementation for the Doimus plugin API. No upstream code included."
+        }
+      ]
+    },
+    "doimus-openevse": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant OpenEVSE integration",
+          "url": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/openevse",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE.md",
+          "changes": "Consulted for the status/state mapping, entity/control set and `python-openevse-http` usage; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "python-openevse-http",
+          "url": "https://github.com/firstof9/python-openevse-http",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "changes": "Consulted for endpoint paths, `/override` merge behaviour and field scaling; independent reimplementation for the Doimus plugin API. No upstream code included."
+        },
+        {
+          "name": "OpenEVSE for Home Assistant",
+          "url": "https://github.com/firstof9/openevse",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Consulted for documented override state semantics (active = charge, disabled = stop). No upstream code included."
+        },
+        {
+          "name": "OpenEVSE ESP32 firmware",
+          "url": "https://github.com/OpenEVSE/openevse_esp32_firmware",
+          "license": "Apache-2.0",
+          "licenseFile": "LICENSE",
+          "changes": "Consulted for `/override` request payload shapes and mode 3/EVSE state codes. No upstream code included."
         }
       ]
     }
