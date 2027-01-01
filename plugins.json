@@ -344,6 +344,23 @@
     ]
   },
   {
+    "id": "doimus-enea",
+    "repository": "https://github.com/doimushome/doimus-enea",
+    "license": "MIT",
+    "display_name": "Enea Portal Odbiorcy",
+    "description": "Enea Operator Portal Odbiorcy meter readings for Poland — cumulative imported and exported energy per PPE.",
+    "category": "Energy",
+    "icon": "📈",
+    "tags": [
+      "enea",
+      "portal-odbiorcy",
+      "energy",
+      "electricity",
+      "poland",
+      "meter"
+    ]
+  },
+  {
     "id": "doimus-energa",
     "repository": "https://github.com/doimushome/doimus-energa",
     "license": "MIT",

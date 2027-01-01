@@ -914,6 +914,20 @@
       "notice": false,
       "upstreams": []
     },
+    "doimus-enea": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant Enea integration",
+          "url": "https://github.com/PanSzelescik/home-assistant-enea",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT Home Assistant integration and its anonymized portal fixtures for the login, PPE list and dashboard response shapes; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
     "doimus-energa": {
       "tier": "plugin",
       "license": "MIT",
