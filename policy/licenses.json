@@ -948,6 +948,20 @@
       "notice": false,
       "upstreams": []
     },
+    "doimus-tauron": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant Tauron AMIplus",
+          "url": "https://github.com/PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT Home Assistant integration for the Keycloak login form, meter option markup, meter-selection POST and current-reading response field; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
     "doimus-tibber": {
       "tier": "plugin",
       "license": "MIT",

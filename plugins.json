@@ -788,6 +788,24 @@
     ]
   },
   {
+    "id": "doimus-tauron",
+    "repository": "https://github.com/doimushome/doimus-tauron",
+    "license": "MIT",
+    "display_name": "Tauron eLicznik",
+    "description": "Tauron eLicznik AMIplus meter readings for Poland — current imported/exported energy registers.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "tauron",
+      "elicznik",
+      "amiplus",
+      "energy",
+      "electricity",
+      "poland",
+      "meter"
+    ]
+  },
+  {
     "id": "doimus-tibber",
     "repository": "https://github.com/doimushome/doimus-tibber",
     "license": "MIT",
