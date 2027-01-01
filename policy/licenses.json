@@ -47,7 +47,7 @@
             "iocare.js",
             "index.js"
           ],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The IOCare client was rewritten against the vendor's documented REST endpoints, using node-html-parser in place of cheerio, and the function-id, mode and air-volume mappings were re-derived from observed device responses."
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The client now talks to Coway's IoCare+ API using the Coway ID device-authorization flow, and the status/sensor attribute mappings were derived from observed device responses."
         }
       ]
     },
