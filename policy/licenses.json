@@ -914,7 +914,27 @@
       "notice": false,
       "upstreams": []
     },
+    "doimus-energa": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "hass-energa-my-meter-api",
+          "url": "https://github.com/ergo5/hass-energa-my-meter-api",
+          "license": "MIT",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the MIT Home Assistant integration and its API reference for the Mój Licznik endpoints, session flow and meter fields; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
     "doimus-energy-optimizer": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-tibber": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,

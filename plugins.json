@@ -344,6 +344,23 @@
     ]
   },
   {
+    "id": "doimus-energa",
+    "repository": "https://github.com/doimushome/doimus-energa",
+    "license": "MIT",
+    "display_name": "Energa Mój Licznik",
+    "description": "Energa Operator Mój Licznik meter readings for Poland — cumulative imported and exported energy from your distribution portal.",
+    "category": "Energy",
+    "icon": "📊",
+    "tags": [
+      "energa",
+      "moj-licznik",
+      "energy",
+      "electricity",
+      "poland",
+      "meter"
+    ]
+  },
+  {
     "id": "doimus-energy-optimizer",
     "repository": "https://github.com/doimushome/doimus-energy-optimizer",
     "license": "MIT",
@@ -751,6 +768,23 @@
       "kasa",
       "camera",
       "sensor"
+    ]
+  },
+  {
+    "id": "doimus-tibber",
+    "repository": "https://github.com/doimushome/doimus-tibber",
+    "license": "MIT",
+    "display_name": "Tibber",
+    "description": "Tibber homes, electricity consumption and dynamic prices via the official GraphQL API.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "tibber",
+      "energy",
+      "electricity",
+      "consumption",
+      "prices",
+      "graphql"
     ]
   },
   {
