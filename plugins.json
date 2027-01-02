@@ -440,6 +440,23 @@
     ]
   },
   {
+    "id": "doimus-fluvius",
+    "repository": "https://github.com/doimushome/doimus-fluvius",
+    "license": "MIT",
+    "display_name": "Fluvius",
+    "description": "Fluvius daily electricity consumption from Mijn Fluvius, with cumulative energy and monthly history.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "fluvius",
+      "mijn-fluvius",
+      "energy",
+      "electricity",
+      "belgium",
+      "meter"
+    ]
+  },
+  {
     "id": "doimus-garden",
     "repository": "https://github.com/doimushome/doimus-garden",
     "license": "MIT",

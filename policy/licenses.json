@@ -948,6 +948,20 @@
       "notice": false,
       "upstreams": []
     },
+    "doimus-fluvius": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Fluvius Home Assistant integration",
+          "url": "https://github.com/sander110419/Fluvius-home-assistant",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT Home Assistant integration for the MSAL metadata/attribute-field login flow, PKCE/token exchange, history endpoint and kWh tariff codes; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
     "doimus-tauron": {
       "tier": "plugin",
       "license": "MIT",
