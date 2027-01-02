@@ -947,6 +947,23 @@
     ]
   },
   {
+    "id": "doimus-wienernetze",
+    "repository": "https://github.com/doimushome/doimus-wienernetze",
+    "license": "MIT",
+    "display_name": "Wiener Netze",
+    "description": "Wiener Netze smart-meter daily electricity consumption in Vienna, with local cumulative monitoring.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "wiener-netze",
+      "smartmeter",
+      "energy",
+      "electricity",
+      "vienna",
+      "meter"
+    ]
+  },
+  {
     "id": "doimus-xiaomi",
     "repository": "https://github.com/doimushome/doimus-xiaomi",
     "license": "Apache-2.0",

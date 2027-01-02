@@ -976,6 +976,20 @@
         }
       ]
     },
+    "doimus-wienernetze": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "WienerNetzeSmartmeter Home Assistant integration",
+          "url": "https://github.com/DarwinsBuddy/WienerNetzeSmartmeter",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT Home Assistant integration for the Keycloak form flow, the app-config gateway-key lookup, the meter list and the bewegungsdaten response fields; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
     "doimus-tauron": {
       "tier": "plugin",
       "license": "MIT",
