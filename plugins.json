@@ -608,6 +608,23 @@
     ]
   },
   {
+    "id": "doimus-naturgy",
+    "repository": "https://github.com/doimushome/doimus-naturgy",
+    "license": "MIT",
+    "display_name": "Naturgy",
+    "description": "Naturgy España electricity consumption and monthly history from the Naturgy customer area.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "naturgy",
+      "omega",
+      "energy",
+      "electricity",
+      "spain",
+      "meter"
+    ]
+  },
+  {
     "id": "doimus-ocpp",
     "repository": "https://github.com/doimushome/doimus-ocpp",
     "license": "MIT",

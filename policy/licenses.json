@@ -962,6 +962,20 @@
         }
       ]
     },
+    "doimus-naturgy": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "naturgy_cli",
+          "url": "https://github.com/Jotis86/naturgy_cli",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT CLI for the Omega authentication call, request headers, traceparent requirement, request pacing and consumption response fields; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
     "doimus-tauron": {
       "tier": "plugin",
       "license": "MIT",
