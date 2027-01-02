@@ -344,6 +344,40 @@
     ]
   },
   {
+    "id": "doimus-enea",
+    "repository": "https://github.com/doimushome/doimus-enea",
+    "license": "MIT",
+    "display_name": "Enea Portal Odbiorcy",
+    "description": "Enea Operator Portal Odbiorcy meter readings for Poland — cumulative imported and exported energy per PPE.",
+    "category": "Energy",
+    "icon": "📈",
+    "tags": [
+      "enea",
+      "portal-odbiorcy",
+      "energy",
+      "electricity",
+      "poland",
+      "meter"
+    ]
+  },
+  {
+    "id": "doimus-energa",
+    "repository": "https://github.com/doimushome/doimus-energa",
+    "license": "MIT",
+    "display_name": "Energa Mój Licznik",
+    "description": "Energa Operator Mój Licznik meter readings for Poland — cumulative imported and exported energy from your distribution portal.",
+    "category": "Energy",
+    "icon": "📊",
+    "tags": [
+      "energa",
+      "moj-licznik",
+      "energy",
+      "electricity",
+      "poland",
+      "meter"
+    ]
+  },
+  {
     "id": "doimus-energy-optimizer",
     "repository": "https://github.com/doimushome/doimus-energy-optimizer",
     "license": "MIT",
@@ -403,6 +437,23 @@
       "charger",
       "energy",
       "soc"
+    ]
+  },
+  {
+    "id": "doimus-fluvius",
+    "repository": "https://github.com/doimushome/doimus-fluvius",
+    "license": "MIT",
+    "display_name": "Fluvius",
+    "description": "Fluvius daily electricity consumption from Mijn Fluvius, with cumulative energy and monthly history.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "fluvius",
+      "mijn-fluvius",
+      "energy",
+      "electricity",
+      "belgium",
+      "meter"
     ]
   },
   {
@@ -554,6 +605,23 @@
       "mqtt",
       "bridge",
       "protocol"
+    ]
+  },
+  {
+    "id": "doimus-naturgy",
+    "repository": "https://github.com/doimushome/doimus-naturgy",
+    "license": "MIT",
+    "display_name": "Naturgy",
+    "description": "Naturgy España electricity consumption and monthly history from the Naturgy customer area.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "naturgy",
+      "omega",
+      "energy",
+      "electricity",
+      "spain",
+      "meter"
     ]
   },
   {
@@ -754,6 +822,41 @@
     ]
   },
   {
+    "id": "doimus-tauron",
+    "repository": "https://github.com/doimushome/doimus-tauron",
+    "license": "MIT",
+    "display_name": "Tauron eLicznik",
+    "description": "Tauron eLicznik AMIplus meter readings for Poland — current imported/exported energy registers.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "tauron",
+      "elicznik",
+      "amiplus",
+      "energy",
+      "electricity",
+      "poland",
+      "meter"
+    ]
+  },
+  {
+    "id": "doimus-tibber",
+    "repository": "https://github.com/doimushome/doimus-tibber",
+    "license": "MIT",
+    "display_name": "Tibber",
+    "description": "Tibber homes, electricity consumption and dynamic prices via the official GraphQL API.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "tibber",
+      "energy",
+      "electricity",
+      "consumption",
+      "prices",
+      "graphql"
+    ]
+  },
+  {
     "id": "doimus-tradfri",
     "repository": "https://github.com/doimushome/doimus-tradfri",
     "license": "MIT",
@@ -841,6 +944,23 @@
       "belkin",
       "plug",
       "switch"
+    ]
+  },
+  {
+    "id": "doimus-wienernetze",
+    "repository": "https://github.com/doimushome/doimus-wienernetze",
+    "license": "MIT",
+    "display_name": "Wiener Netze",
+    "description": "Wiener Netze smart-meter daily electricity consumption in Vienna, with local cumulative monitoring.",
+    "category": "Energy",
+    "icon": "⚡",
+    "tags": [
+      "wiener-netze",
+      "smartmeter",
+      "energy",
+      "electricity",
+      "vienna",
+      "meter"
     ]
   },
   {

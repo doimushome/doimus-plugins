@@ -47,7 +47,7 @@
             "iocare.js",
             "index.js"
           ],
-          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The IOCare client was rewritten against the vendor's documented REST endpoints, using node-html-parser in place of cheerio, and the function-id, mode and air-volume mappings were re-derived from observed device responses."
+          "changes": "The HomeKit accessory layer was replaced by the Doimus native plugin API. The client now talks to Coway's IoCare+ API using the Coway ID device-authorization flow, and the status/sensor attribute mappings were derived from observed device responses."
         }
       ]
     },
@@ -914,7 +914,97 @@
       "notice": false,
       "upstreams": []
     },
+    "doimus-enea": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant Enea integration",
+          "url": "https://github.com/PanSzelescik/home-assistant-enea",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT Home Assistant integration and its anonymized portal fixtures for the login, PPE list and dashboard response shapes; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
+    "doimus-energa": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "hass-energa-my-meter-api",
+          "url": "https://github.com/ergo5/hass-energa-my-meter-api",
+          "license": "MIT",
+          "licenseFile": "LICENSE.md",
+          "changes": "Referred to the MIT Home Assistant integration and its API reference for the Mój Licznik endpoints, session flow and meter fields; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
     "doimus-energy-optimizer": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": false,
+      "upstreams": []
+    },
+    "doimus-fluvius": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Fluvius Home Assistant integration",
+          "url": "https://github.com/sander110419/Fluvius-home-assistant",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT Home Assistant integration for the MSAL metadata/attribute-field login flow, PKCE/token exchange, history endpoint and kWh tariff codes; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
+    "doimus-naturgy": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "naturgy_cli",
+          "url": "https://github.com/Jotis86/naturgy_cli",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT CLI for the Omega authentication call, request headers, traceparent requirement, request pacing and consumption response fields; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
+    "doimus-wienernetze": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "WienerNetzeSmartmeter Home Assistant integration",
+          "url": "https://github.com/DarwinsBuddy/WienerNetzeSmartmeter",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT Home Assistant integration for the Keycloak form flow, the app-config gateway-key lookup, the meter list and the bewegungsdaten response fields; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
+    "doimus-tauron": {
+      "tier": "plugin",
+      "license": "MIT",
+      "notice": true,
+      "upstreams": [
+        {
+          "name": "Home Assistant Tauron AMIplus",
+          "url": "https://github.com/PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus",
+          "license": "MIT",
+          "licenseFile": "LICENSE",
+          "changes": "Referred to the MIT Home Assistant integration for the Keycloak login form, meter option markup, meter-selection POST and current-reading response field; independent Node.js/Doimus reimplementation with no upstream source code copied."
+        }
+      ]
+    },
+    "doimus-tibber": {
       "tier": "plugin",
       "license": "MIT",
       "notice": false,
